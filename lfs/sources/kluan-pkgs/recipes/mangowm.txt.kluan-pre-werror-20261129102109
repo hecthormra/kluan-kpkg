@@ -1,0 +1,8 @@
+NAME=mangowm
+VERSION=0.19.5
+SOURCE=mangowm-0.19.5.tar.xz
+DEPS="wlroots scenefx wayland wayland-protocols libinput libxkbcommon pcre2 pixman cjson pango mesa"
+DESC="Compositor Wayland minimo mangowm (sem Xwayland)"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D xwayland=disabled"
+BUILD_FLAGS=-j2

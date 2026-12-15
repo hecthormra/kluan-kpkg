@@ -1,0 +1,7 @@
+NAME=markupsafe
+VERSION=3.0.2
+SOURCE=markupsafe-3.0.2.tar.gz
+DEPS="python"
+DESC="Biblioteca Python de escape de HTML"
+BUILD_SYSTEM=python
+PY_PACKAGE=MarkupSafe

@@ -1,0 +1,8 @@
+NAME=pkgconf
+VERSION=2.5.1
+SOURCE=pkgconf-2.5.1.tar.xz
+DESC="Gerenciador de metadados de bibliotecas"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --docdir=/usr/share/doc/pkgconf-2.5.1"
+POST_INSTALL="set -e; ln -sfv pkgconf /usr/bin/pkg-config; if [ -e /usr/share/man/man1/pkgconf.1 ]; then ln -sfv pkgconf.1 /usr/share/man/man1/pkg-config.1; else printf 'AVISO: pkgconf.1 ausente; pkg-config.1 nao criado\n'; fi"
+NOTES="POST_INSTALL reproduz os links pkg-config/pkg-config.1 do LFS 12.4 8.19. Guard de chroot do kpkg."

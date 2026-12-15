@@ -1,0 +1,7 @@
+NAME=setuptools
+VERSION=80.9.0
+SOURCE=setuptools-80.9.0.tar.gz
+DEPS="python"
+DESC="Ferramenta de build/distribuição Python"
+BUILD_SYSTEM=python
+PY_PACKAGE=setuptools

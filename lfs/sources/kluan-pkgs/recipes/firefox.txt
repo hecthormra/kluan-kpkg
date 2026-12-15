@@ -1,0 +1,12 @@
+NAME=firefox
+VERSION=161.0
+SOURCE=firefox-161.0.tar.xz
+DEPS="gtk3 dbus alsa-lib pulseaudio"
+DESC="Firefox 161.0 binario oficial Mozilla instalado em /opt/firefox (sem strip)"
+BUILD_SYSTEM=custom
+# Sem strip: nenhuma etapa de strip na receita e o kpkg tambem nao stripa binarios.
+# Equivale ao --disable-install-strip da documentacao de build da Mozilla.
+# O tarball de release ja vem sem simbolos de debug; para simbolos use o
+# crashreporter-symbols.zip da mesma release no servidor da Mozilla.
+CUSTOM_BUILD=":"
+CUSTOM_INSTALL="install -d $STAGE/opt && cp -a firefox $STAGE/opt/firefox && install -d $STAGE/usr/bin && ln -sfn /opt/firefox/firefox $STAGE/usr/bin/firefox && install -d $STAGE/usr/share/applications && printf '%s\n' '[Desktop Entry]' 'Type=Application' 'Name=Firefox' 'Exec=/opt/firefox/firefox %u' 'Icon=/opt/firefox/browser/chrome/icons/default/default128.png' 'Categories=Network;WebBrowser;' 'MimeType=x-scheme-handler/http;x-scheme-handler/https;text/html;' > $STAGE/usr/share/applications/firefox.desktop"

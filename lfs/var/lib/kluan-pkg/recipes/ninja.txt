@@ -1,0 +1,8 @@
+NAME=ninja
+VERSION=1.13.1
+SOURCE=ninja-1.13.1.tar.gz
+DEPS="python"
+DESC="Ferramenta de build ninja"
+BUILD_SYSTEM=custom
+CUSTOM_BUILD="python3 configure.py --bootstrap"
+CUSTOM_INSTALL="install -vDm755 ninja "$STAGE/usr/bin/ninja"; install -vDm644 misc/bash-completion "$STAGE/usr/share/bash-completion/completions/ninja"; install -vDm644 misc/zsh-completion "$STAGE/usr/share/zsh/site-functions/_ninja""

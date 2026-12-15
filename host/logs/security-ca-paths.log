@@ -1,0 +1,12 @@
+=== explicit cacert
+status=200
+=== explicit capath
+status=200
+=== openssl s_client verify
+subject=CN=example.com
+issuer=C=US, O=SSL Corporation, CN=Cloudflare TLS Issuing ECC CA 3
+Verify return code: 0 (ok)
+=== curl verbose paths
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+* SSL certificate problem: unable to get local issuer certificate
+curl: (60) SSL certificate problem: unable to get local issuer certificate

@@ -1,0 +1,7 @@
+NAME=sed
+VERSION=4.9
+SOURCE=sed-4.9.tar.xz
+DEPS=glibc
+DESC=Editor de fluxo
+CONFIGURE_FLAGS="--prefix=/usr"
+BUILD_SYSTEM=auto

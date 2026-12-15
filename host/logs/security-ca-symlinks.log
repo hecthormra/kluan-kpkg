@@ -1,0 +1,14 @@
+=== ajustando CA bundle para curl/wget 2026-11-29 14:31:00 ===
+'/etc/ssl/certs/ca-bundle.crt' -> '/etc/pki/tls/certs/ca-bundle.crt'
+'/etc/ssl/certs/ca-certificates.crt' -> '/etc/pki/tls/certs/ca-bundle.crt'
+install: não foi possível criar arquivo comum '/sources/kluan-pkgs/recipes/make-ca.txt': Arquivo ou diretório inexistente
+=== receita sincronizada
+9:POST_INSTALL="install -vdm755 /etc/ssl/local && /usr/sbin/make-ca -g && ln -sfv /etc/pki/tls/certs/ca-bundle.crt /etc/ssl/certs/ca-bundle.crt && ln -sfv /etc/pki/tls/certs/ca-bundle.crt /etc/ssl/certs/ca-certificates.crt && mkdir -pv /etc/profile.d && printf '%s\n' '# Begin /etc/profile.d/pythoncerts.sh' '' 'export _PIP_STANDALONE_CERT=/etc/pki/tls/certs/ca-bundle.crt' '' '# End /etc/profile.d/pythoncerts.sh' > /etc/profile.d/pythoncerts.sh && chmod 0644 /etc/profile.d/pythoncerts.sh"
+=== teste curl
+curl: (60) SSL certificate problem: unable to get local issuer certificate
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the webpage mentioned above.
+https_status=000

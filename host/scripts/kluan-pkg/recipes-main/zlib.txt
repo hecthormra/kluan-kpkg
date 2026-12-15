@@ -1,0 +1,7 @@
+NAME=zlib
+VERSION=1.3.1
+SOURCE=zlib-1.3.1.tar.gz
+DEPS=glibc
+DESC=Biblioteca de compressão zlib
+CONFIGURE_FLAGS="--prefix=/usr"
+BUILD_SYSTEM=auto

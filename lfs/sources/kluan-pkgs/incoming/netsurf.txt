@@ -1,0 +1,9 @@
+NAME=netsurf
+VERSION=3.11
+SOURCE=netsurf-all-3.11.tar.gz
+DEPS="gtk3 curl openssl libjpeg libpng"
+DESC="Navegador NetSurf 3.11 com frontend GTK3, compilado apenas com GCC"
+BUILD_SYSTEM=custom
+CUSTOM_BUILD="make -j2 TARGET=gtk3 PREFIX=/usr WARNFLAGS='-Wall -W -Wno-error' build install"
+CUSTOM_INSTALL="cp -a inst-gtk3/include/. $DESTDIR/usr/include/ && cp -a inst-gtk3/lib/. $DESTDIR/usr/lib/ && install -m 0755 inst-gtk3/bin/nsgenbind $DESTDIR/usr/bin/nsgenbind && find $DESTDIR/usr/lib/pkgconfig -name '*.pc' -exec sed -i 's|/tmp/kluan-pkg/build-netsurf-3.11/inst-gtk3|/usr|g' {} +"
+POST_INSTALL="ln -sfn netsurf-gtk3 /usr/bin/netsurf && install -d /usr/share/applications && printf '[Desktop Entry]\nType=Application\nName=NetSurf\nExec=netsurf %%u\nIcon=internet-web-browser\nCategories=Network;WebBrowser;\nMimeType=x-scheme-handler/http;x-scheme-handler/https;text/html;\n' > /usr/share/applications/netsurf.desktop && ldconfig"

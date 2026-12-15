@@ -1,0 +1,9 @@
+NAME=libjpeg
+VERSION=9e
+SOURCE=jpegsrc.v9e.tar.gz
+DEPS=""
+DESC="Biblioteca JPEG da IJG (necessaria para gdk-pixbuf e NetSurf)"
+BUILD_SYSTEM=make
+CONFIGURE_FLAGS="--prefix=/usr --enable-shared --disable-static"
+MAKEFLAGS=-j2
+POST_INSTALL="install -d /usr/lib/pkgconfig && printf 'prefix=/usr\nexec_prefix=${prefix}\nlibdir=${prefix}/lib\nincludedir=${prefix}/include\n\nName: libjpeg\nDescription: IJG JPEG library\nVersion: 9e\nLibs: -L${libdir} -ljpeg\nCflags: -I${includedir}\n' > /usr/lib/pkgconfig/libjpeg.pc && ldconfig"

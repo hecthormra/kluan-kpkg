@@ -1,0 +1,13 @@
+NAME=lua
+VERSION=5.4.8
+SOURCE=lua-5.4.8.tar.gz
+DEPS=""
+DESC="Lua 5.4.8 - linguagem embutivel (liblua compartilhada + pkg-config lua/lua5.4/lua-5.4)"
+BUILD_SYSTEM=custom
+# make linux = -DLUA_USE_LINUX (sem readline). -fPIC para a lib compartilhada.
+# A lista de objetos e a BASE_O (CORE_O + LIB_O) do src/Makefile 5.4.8.
+CUSTOM_BUILD=make linux MYCFLAGS='-fPIC' && cd src && gcc -shared -Wl,-soname,liblua.so.5.4 -o liblua.so.5.4.8 lapi.o lcode.o lctype.o ldebug.o ldo.o ldump.o lfunc.o lgc.o llex.o lmem.o lobject.o lopcodes.o lparser.o lstate.o lstring.o ltable.o ltm.o lundump.o lvm.o lzio.o lauxlib.o lbaselib.o lcorolib.o ldblib.o liolib.o lmathlib.o loadlib.o loslib.o lstrlib.o ltablib.o lutf8lib.o linit.o -lm -ldl && ln -sf liblua.so.5.4.8 liblua.so.5.4 && ln -sf liblua.so.5.4.8 liblua.so
+# Instala no stage ($STAGE) e cria os .pc com prefix=/usr. O .pc e instalado
+# com três nomes porque o WirePlumber procura lua-5.4/lua5.4/lua (nessa ordem).
+CUSTOM_INSTALL=printf '%s\n' 'prefix=/usr' 'exec_prefix=${prefix}' 'libdir=${exec_prefix}/lib' 'includedir=${prefix}/include' '' 'Name: Lua' 'Description: An Extensible Extension Language' 'Version: 5.4.8' 'Requires:' 'Libs: -L${libdir} -llua -lm -ldl' 'Cflags: -I${includedir}' > lua.pc && make INSTALL_TOP="$STAGE/usr" INSTALL_DATA='cp -d' INSTALL_MAN="$STAGE/usr/share/man/man1" TO_LIB='liblua.a liblua.so liblua.so.5.4 liblua.so.5.4.8' install && install -D -m644 lua.pc "$STAGE/usr/lib/pkgconfig/lua.pc" && install -D -m644 lua.pc "$STAGE/usr/lib/pkgconfig/lua5.4.pc" && install -D -m644 lua.pc "$STAGE/usr/lib/pkgconfig/lua-5.4.pc" && :
+POST_INSTALL="ldconfig"

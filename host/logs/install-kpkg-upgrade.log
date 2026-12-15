@@ -1,0 +1,11 @@
+spawn su -c bash /home/hecthor/kluan-lfs/logs/install-kpkg-upgrade.cmd
+Senha: 
+=== kpkg instalado ===
+bash -n OK
+Pacote:     man-pages
+Versão:     6.15
+Instalado:  2026-11-28 00:04:01
+=== receitas instaladas ===
+83
+80
+=== install OK ===

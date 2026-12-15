@@ -1,0 +1,6 @@
+NAME=tar
+VERSION=1.35
+SOURCE=tar-1.35.tar.xz
+DESC="Arquivador tar"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr"

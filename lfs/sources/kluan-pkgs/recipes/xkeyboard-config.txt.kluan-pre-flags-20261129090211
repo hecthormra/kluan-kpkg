@@ -1,0 +1,8 @@
+NAME=xkeyboard-config
+VERSION=2.45
+SOURCE=xkeyboard-config-2.45.tar.xz
+DEPS=""
+DESC="Dados de layout de teclado XKB"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release"
+BUILD_FLAGS=-j2

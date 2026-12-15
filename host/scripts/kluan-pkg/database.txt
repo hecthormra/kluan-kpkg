@@ -1,0 +1,3 @@
+# kpkg — banco de pacotes instalados
+# Formato: nome|versao|data_instalacao|arquivo_origem|dependencias_declaradas
+# Uma linha por pacote. Linhas iniciadas por # são ignoradas pelo gerenciador.

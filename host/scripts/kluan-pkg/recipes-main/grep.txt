@@ -1,0 +1,7 @@
+NAME=grep
+VERSION=3.12
+SOURCE=grep-3.12.tar.xz
+DEPS=glibc
+DESC=Busca de texto em arquivos
+CONFIGURE_FLAGS="--prefix=/usr"
+BUILD_SYSTEM=auto

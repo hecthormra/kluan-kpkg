@@ -1,0 +1,9 @@
+NAME=cmake
+VERSION=3.31.6
+SOURCE=cmake-3.31.6.tar.gz
+DEPS="gcc make zlib expat bzip2 xz curl"
+OPTIONAL_DEPS="ninja python"
+DESC="CMake 3.31.6 - gerador de build compilado via bootstrap com GCC puro (sem LLVM)"
+BUILD_SYSTEM=custom
+CUSTOM_BUILD="./bootstrap --prefix=/usr --mandir=/usr/share/man --parallel=$(nproc) --system-bzip2 --system-expat --system-liblzma --system-zlib --system-zstd && make -j$(nproc)"
+CUSTOM_INSTALL="make install DESTDIR=$STAGE"

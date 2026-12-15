@@ -1,0 +1,9 @@
+NAME=pcre2
+VERSION=10.45
+SOURCE=pcre2-10.45.tar.bz2
+DEPS=""
+DESC="Biblioteca de expressoes regulares PCRE2"
+BUILD_SYSTEM=make
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --enable-unicode-properties --enable-jit --enable-pcre2-16 --enable-pcre2-32"
+MAKEFLAGS=-j2
+POST_INSTALL="ldconfig"

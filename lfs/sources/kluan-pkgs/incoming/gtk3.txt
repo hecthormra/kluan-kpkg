@@ -1,0 +1,10 @@
+NAME=gtk3
+VERSION=3.24.43
+SOURCE=gtk+-3.24.43.tar.xz
+DEPS="glib cairo pango gdk-pixbuf atk libepoxy wayland wayland-protocols libxkbcommon mesa"
+OPTIONAL_DEPS="iso-codes"
+DESC="GTK3 somente Wayland (sem X11, sem Xwayland)"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D x11_backend=false -D wayland_backend=true -D broadway_backend=false -D win32_backend=false -D quartz_backend=false -D introspection=false -D demos=false -D examples=false -D tests=false -D installed_tests=false -D man=false -D gtk_doc=false -D print_backends=file,lpr -D colord=no -D cloudproviders=false -D tracker3=false -D builtin_immodules=backend -D werror=false"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig && gtk-update-icon-cache -q -f -t /usr/share/icons/hicolor 2>/dev/null || true"

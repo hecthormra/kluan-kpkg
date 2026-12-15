@@ -1,0 +1,17 @@
+# kpkg — configuração (formato KEY=value)
+# Todos os arquivos de dados são .txt.
+DB_FILE=/var/lib/kluan-pkg/database.txt
+FILES_DIR=/var/lib/kluan-pkg/files
+LOG_FILE=/var/log/kluan-pkg.txt
+DEPS_FILE=/etc/kluan-pkg-deps.txt
+TMP_DIR=/tmp/kluan-pkg
+RECIPE_DIR=/sources/kluan-pkgs/recipes
+SOURCE_DIR=/sources/kluan-pkgs/sources
+FLAGS_DIR=/sources/kluan-pkgs/flags
+PATCH_DIR=/sources/kluan-pkgs/patches
+INCOMING_DIR=/sources/kluan-pkgs/incoming
+# Flags globais aplicadas a todos os builds antes das flags da receita.
+KFLAGS=
+PORTAGE_LOGS=1
+PORTAGE_LOG_DIR=/var/log/kluan-pkg/portage
+FORCE_GCC=1

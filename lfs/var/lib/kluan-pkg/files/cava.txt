@@ -1,0 +1,2 @@
+usr/bin/cava
+usr/share/consolefonts/cava.psf

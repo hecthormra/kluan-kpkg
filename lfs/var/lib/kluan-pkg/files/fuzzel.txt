@@ -1,0 +1,9 @@
+etc/xdg/fuzzel/fuzzel.ini
+usr/bin/fuzzel
+usr/share/doc/fuzzel/CHANGELOG.md
+usr/share/doc/fuzzel/LICENSE
+usr/share/doc/fuzzel/README.md
+usr/share/fish/vendor_completions.d/fuzzel.fish
+usr/share/man/man1/fuzzel.1
+usr/share/man/man5/fuzzel.ini.5
+usr/share/zsh/site-functions/_fuzzel

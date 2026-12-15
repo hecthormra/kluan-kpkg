@@ -1,0 +1,7 @@
+NAME=libdrm
+VERSION=2.4.125
+SOURCE=libdrm-2.4.125.tar.xz
+DEPS=""
+DESC="Biblioteca Direct Rendering Manager"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D intel=enabled -D radeon=disabled -D amdgpu=disabled -D nouveau=disabled -D vmwgfx=disabled -D tests=false -D man-pages=disabled"

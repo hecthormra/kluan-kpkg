@@ -1,0 +1,7 @@
+NAME=python
+VERSION=3.13.7
+SOURCE=Python-3.13.7.tar.xz
+DESC="Interpretador Python 3"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --enable-shared --with-system-expat --enable-optimizations --without-static-libpython"
+NOTES="Páginas HTML opcionais em tarball separado."

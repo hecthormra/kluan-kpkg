@@ -1,0 +1,6 @@
+NAME=bison
+VERSION=3.8.2
+SOURCE=bison-3.8.2.tar.xz
+DESC="Gerador de analisadores sintáticos"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --docdir=/usr/share/doc/bison-3.8.2"

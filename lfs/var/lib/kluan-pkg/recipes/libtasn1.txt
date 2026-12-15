@@ -1,0 +1,9 @@
+NAME=libtasn1
+VERSION=4.20.0
+SOURCE=libtasn1-4.20.0.tar.gz
+DEPS=""
+DESC="Biblioteca ASN.1 DER/BER (dependencia do p11-kit)"
+BUILD_SYSTEM=make
+CONFIGURE_FLAGS="--prefix=/usr --disable-static"
+MAKEFLAGS=-j2
+POST_INSTALL="ldconfig"

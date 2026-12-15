@@ -1,0 +1,8 @@
+usr/include/elfutils/elf-knowledge.h
+usr/include/gelf.h
+usr/include/libelf.h
+usr/include/nlist.h
+usr/lib/libelf-0.193.so
+usr/lib/libelf.a
+usr/lib/libelf.so
+usr/lib/libelf.so.1

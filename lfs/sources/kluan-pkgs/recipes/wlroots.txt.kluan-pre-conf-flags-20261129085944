@@ -1,0 +1,9 @@
+NAME=wlroots
+VERSION=0.20.2
+SOURCE=wlroots-0.20.2.tar.xz
+DEPS="wayland wayland-protocols libdrm mesa libinput libxkbcommon seatd libdisplay-info libliftoff pixman"
+DESC="Biblioteca wlroots para compositores Wayland (sem Xwayland)"
+BUILD_SYSTEM=meson
+CONF_FLAGS="--prefix=/usr --buildtype=release -D xwayland=disabled -D examples=false -D backends=drm,libinput -D session=enabled -D renderers=gles2 -D allocators=gbm -D libliftoff=enabled -D color-management=disabled"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

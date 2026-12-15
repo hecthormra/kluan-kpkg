@@ -1,0 +1,11 @@
+NAME=cjson
+VERSION=1.7.19
+SOURCE=cjson-1.7.19.tar.xz
+DEPS=""
+DESC="Biblioteca JSON C (instalada em /usr com libcjson.pc para mangowm)"
+BUILD_SYSTEM=make
+CONFIGURE=no
+MAKEFLAGS=-j2
+BUILD_FLAGS=PREFIX=/usr
+INSTALL_FLAGS=PREFIX=/usr
+POST_INSTALL="install -d -m 0755 /usr/lib/pkgconfig && printf 'prefix=/usr\nexec_prefix=/usr\nlibdir=/usr/lib\nincludedir=/usr/include\n\nName: libcjson\nDescription: Ultralight C JSON library\nVersion: 1.7.19\nLibs: -L/usr/lib -lcjson\nCflags: -I/usr/include/cjson\n' > /usr/lib/pkgconfig/libcjson.pc && ldconfig"

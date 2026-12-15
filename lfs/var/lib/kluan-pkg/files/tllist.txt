@@ -1,0 +1,4 @@
+usr/include/tllist.h
+usr/lib/pkgconfig/tllist.pc
+usr/share/doc/tllist/LICENSE
+usr/share/doc/tllist/README.md

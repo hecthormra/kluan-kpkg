@@ -1,0 +1,9 @@
+NAME=freetype
+VERSION=2.13.3
+SOURCE=freetype-2.13.3.tar.xz
+DEPS="zlib libpng"
+DESC="Biblioteca de renderizacao de fontes"
+BUILD_SYSTEM=make
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --with-harfbuzz=no"
+MAKEFLAGS=-j2
+POST_INSTALL="ldconfig"

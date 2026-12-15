@@ -1,0 +1,8 @@
+NAME=kmod
+VERSION=34.2
+SOURCE=kmod-34.2.tar.xz
+DEPS="meson ninja zlib"
+DESC="Utilitários de módulos do kernel"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -Dmanpages=false"
+MESON_BUILD_DIR=build

@@ -1,0 +1,8 @@
+NAME=dejagnu
+VERSION=1.6.3
+SOURCE=dejagnu-1.6.3.tar.gz
+DEPS="expect tcl"
+DESC="Framework de testes"
+BUILD_SYSTEM=auto
+BUILD_OUT_DIR=build
+CONFIGURE_FLAGS="--prefix=/usr"

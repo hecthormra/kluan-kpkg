@@ -1,0 +1,8 @@
+NAME=binutils
+VERSION=2.45
+SOURCE=binutils-2.45.tar.xz
+DESC="Ferramentas binárias GNU"
+BUILD_SYSTEM=auto
+BUILD_OUT_DIR=build
+CONFIGURE_FLAGS="--prefix=/usr --sysconfdir=/etc --enable-ld=default --enable-plugins --enable-shared --disable-werror --enable-64-bit-bfd --enable-new-dtags --with-system-zlib --enable-default-hash-style=gnu"
+INSTALL_FLAGS=docdir=/usr/share/doc/binutils-2.45

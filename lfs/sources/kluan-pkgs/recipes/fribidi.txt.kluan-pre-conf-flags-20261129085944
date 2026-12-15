@@ -1,0 +1,9 @@
+NAME=fribidi
+VERSION=1.0.16
+SOURCE=fribidi-1.0.16.tar.xz
+DEPS=""
+DESC="Biblioteca de texto bidirecional"
+BUILD_SYSTEM=meson
+CONF_FLAGS="--prefix=/usr --buildtype=release -D docs=false"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

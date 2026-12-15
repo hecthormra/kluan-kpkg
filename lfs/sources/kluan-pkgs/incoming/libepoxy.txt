@@ -1,0 +1,9 @@
+NAME=libepoxy
+VERSION=1.5.10
+SOURCE=libepoxy-1.5.10.tar.gz
+DEPS="mesa"
+DESC="Dispatch de OpenGL/EGL para GTK3 (apenas EGL, sem X11/GLX)"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D glx=no -D x11=false -D egl=yes -D docs=false -D tests=false"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

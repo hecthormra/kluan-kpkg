@@ -1,0 +1,7 @@
+NAME=diffutils
+VERSION=3.12
+SOURCE=diffutils-3.12.tar.xz
+DEPS=glibc
+DESC=Utilitários diff/cmp
+CONFIGURE_FLAGS="--prefix=/usr"
+BUILD_SYSTEM=auto

@@ -1,0 +1,9 @@
+usr/include/scenefx-0.5/scenefx/render/fx_renderer/fx_offscreen_buffers.h
+usr/include/scenefx-0.5/scenefx/render/fx_renderer/fx_renderer.h
+usr/include/scenefx-0.5/scenefx/render/pass.h
+usr/include/scenefx-0.5/scenefx/types/fx/blur_data.h
+usr/include/scenefx-0.5/scenefx/types/fx/clipped_region.h
+usr/include/scenefx-0.5/scenefx/types/linked_node.h
+usr/include/scenefx-0.5/scenefx/types/wlr_scene.h
+usr/lib/libscenefx-0.5.so
+usr/lib/pkgconfig/scenefx-0.5.pc

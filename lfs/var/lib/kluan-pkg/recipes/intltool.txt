@@ -1,0 +1,8 @@
+NAME=intltool
+VERSION=0.51.0
+SOURCE=intltool-0.51.0.tar.gz
+DEPS="perl"
+DESC="Ferramentas de internacionalização"
+BUILD_SYSTEM=auto
+PRE_CONFIGURE="sed -i 's:\\\${:\\\$\\{:' intltool-update.in"
+CONFIGURE_FLAGS="--prefix=/usr"

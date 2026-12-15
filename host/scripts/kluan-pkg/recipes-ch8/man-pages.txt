@@ -1,0 +1,7 @@
+NAME=man-pages
+VERSION=6.15
+SOURCE=man-pages-6.15.tar.xz
+DESC="Páginas de manual do Linux"
+BUILD_SYSTEM=make
+MAKEFLAGS=-R
+INSTALL_FLAGS="GIT=false prefix=/usr"

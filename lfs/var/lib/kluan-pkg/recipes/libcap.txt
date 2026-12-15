@@ -1,0 +1,8 @@
+NAME=libcap
+VERSION=2.76
+SOURCE=libcap-2.76.tar.xz
+DESC="Biblioteca de capacidades POSIX"
+BUILD_SYSTEM=auto
+PRE_CONFIGURE="sed -i '/install -m.*STA/d' libcap/Makefile"
+BUILD_FLAGS="prefix=/usr lib=lib"
+INSTALL_FLAGS="prefix=/usr lib=lib"

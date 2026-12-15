@@ -1,0 +1,7 @@
+NAME=acl
+VERSION=2.3.2
+SOURCE=acl-2.3.2.tar.xz
+DEPS="attr"
+DESC="Utilitários de listas de controle de acesso"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --docdir=/usr/share/doc/acl-2.3.2"

@@ -1,0 +1,9 @@
+NAME=readline
+VERSION=8.3
+SOURCE=readline-8.3.tar.gz
+DESC="Biblioteca de edição de linha"
+BUILD_SYSTEM=auto
+PRE_CONFIGURE="sed -i '/MV.*old/d' Makefile.in && sed -i '/{OLDSUFF}/c:' support/shlib-install && sed -i 's/-Wl,-rpath,[^ ]*//' support/shobj-conf"
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --with-curses --docdir=/usr/share/doc/readline-8.3"
+BUILD_FLAGS=SHLIB_LIBS=-lncursesw
+NOTES="Documentação opcional: use readline-8.3-docs tarball separadamente."

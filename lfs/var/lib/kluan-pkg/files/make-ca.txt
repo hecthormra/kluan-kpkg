@@ -1,0 +1,6 @@
+etc/make-ca/CS.txt
+etc/make-ca/ISRG_Root_X1.pem
+etc/make-ca/make-ca.conf.dist
+usr/libexec/make-ca/copy-trust-modifications
+usr/sbin/make-ca
+usr/share/man/man8/make-ca.8

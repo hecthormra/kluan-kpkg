@@ -1,0 +1,9 @@
+NAME=foot
+VERSION=1.11.0
+SOURCE=foot-1.11.0.tar.gz
+DEPS="wayland wayland-protocols libxkbcommon fcft tllist pixman fontconfig"
+DESC="Terminal Wayland foot (compativel com fcft 3.x)"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D werror=false -D docs=disabled -D terminfo=enabled -D grapheme-clustering=disabled"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

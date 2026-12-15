@@ -1,0 +1,9 @@
+NAME=libsndfile
+VERSION=1.2.2
+SOURCE=libsndfile-1.2.2.tar.xz
+DEPS=""
+DESC="libsndfile 1.2.2 - leitura/escrita de arquivos de audio amostrados"
+BUILD_SYSTEM=make
+# BLFS 12.4: remove typedef quebrado com GCC-15 antes do configure
+PRE_CONFIGURE="sed '/typedef enum/,/bool ;/d' -i src/ALAC/alac_{en,de}coder.c"
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --docdir=/usr/share/doc/libsndfile-1.2.2"

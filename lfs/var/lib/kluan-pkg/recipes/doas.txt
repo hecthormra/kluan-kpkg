@@ -1,0 +1,10 @@
+NAME=doas
+VERSION=6.8.2
+SOURCE=opendoas-6.8.2.tar.xz
+DEPS=""
+DESC="OpenDoas com autenticacao shadow para o usuario user0"
+BUILD_SYSTEM=make
+CONFIGURE_FLAGS="--prefix=/usr --sysconfdir=/etc --with-shadow --without-pam"
+BUILD_FLAGS=-j2
+MAKEFLAGS=-j2
+POST_INSTALL="install -d -m 0755 /etc && printf 'permit keepenv user0\\n' > /etc/doas.conf && chown root:root /etc/doas.conf && chmod 0644 /etc/doas.conf && chmod 4755 /usr/bin/doas && ldconfig"

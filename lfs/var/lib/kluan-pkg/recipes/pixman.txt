@@ -1,0 +1,9 @@
+NAME=pixman
+VERSION=0.46.4
+SOURCE=pixman-0.46.4.tar.gz
+DEPS=""
+DESC="Biblioteca de composicao de pixels"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D gtk=disabled -D libpng=disabled -D tests=disabled"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

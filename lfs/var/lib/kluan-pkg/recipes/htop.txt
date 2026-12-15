@@ -1,0 +1,8 @@
+NAME=htop
+VERSION=3.4.1
+SOURCE=htop-3.4.1.tar.xz
+DEPS="ncurses"
+OPTIONAL_DEPS="lm-sensors lsof strace"
+DESC="htop 3.4.1 - monitor de processos TUI (autotools, GCC puro)"
+BUILD_SYSTEM=make
+CONF_FLAGS="--prefix=/usr"

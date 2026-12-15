@@ -1,0 +1,9 @@
+NAME=scenefx
+VERSION=0.5
+SOURCE=scenefx-0.5.tar.xz
+DEPS="wlroots libdrm libxkbcommon pixman wayland wayland-protocols lcms2 mesa"
+DESC="Substituto da API scene do wlroots com efeitos"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D examples=false -D renderers=gles2 -D color-management=disabled -D tracy_enable=false"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

@@ -1,0 +1,10 @@
+NAME=scdoc
+VERSION=1.11.2
+SOURCE=scdoc-1.11.2.tar.gz
+DEPS=""
+DESC="Gerador de man pages exigido pelo fuzzel"
+BUILD_SYSTEM=make
+CONFIGURE=no
+MAKEFLAGS=-j2
+BUILD_FLAGS=PREFIX=/usr
+INSTALL_FLAGS=PREFIX=/usr

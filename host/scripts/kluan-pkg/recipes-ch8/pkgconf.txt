@@ -1,0 +1,6 @@
+NAME=pkgconf
+VERSION=2.5.1
+SOURCE=pkgconf-2.5.1.tar.xz
+DESC="Gerenciador de metadados de bibliotecas"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --docdir=/usr/share/doc/pkgconf-2.5.1"

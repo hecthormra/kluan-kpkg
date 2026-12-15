@@ -1,0 +1,8 @@
+NAME=iproute2
+VERSION=6.16.0
+SOURCE=iproute2-6.16.0.tar.xz
+DESC="Utilitários de rede iproute2"
+BUILD_SYSTEM=auto
+PRE_CONFIGURE="sed -i /ARPD/d Makefile"
+BUILD_FLAGS=NETNS_RUN_DIR=/run/netns
+INSTALL_FLAGS=SBINDIR=/usr/sbin

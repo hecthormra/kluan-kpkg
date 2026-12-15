@@ -1,0 +1,7 @@
+NAME=inetutils
+VERSION=2.6
+SOURCE=inetutils-2.6.tar.xz
+DESC="Utilitários de rede"
+BUILD_SYSTEM=auto
+PRE_CONFIGURE="sed -i 's/def HAVE_TERMCAP_TGETENT/ 1/' telnet/telnet.c"
+CONFIGURE_FLAGS="--prefix=/usr --bindir=/usr/bin --localstatedir=/var --disable-logger --disable-whois --disable-rcp --disable-rexec --disable-rlogin --disable-rsh --disable-servers"

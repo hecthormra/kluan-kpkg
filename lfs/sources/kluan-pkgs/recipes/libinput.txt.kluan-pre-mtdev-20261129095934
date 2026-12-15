@@ -1,0 +1,9 @@
+NAME=libinput
+VERSION=1.32.0
+SOURCE=libinput-1.32.0.tar.xz
+DEPS="libevdev libdrm udev"
+DESC="Biblioteca de dispositivos de entrada"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D documentation=false -D libwacom=false -D debug-gui=false -D tests=false -D install-tests=false -D mtdev=false -D lua-plugins=false"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

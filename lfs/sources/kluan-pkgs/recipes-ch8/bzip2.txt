@@ -1,0 +1,9 @@
+NAME=bzip2
+VERSION=1.0.8
+SOURCE=bzip2-1.0.8.tar.gz
+DESC="Compressor bzip2"
+BUILD_SYSTEM=custom
+PATCHES=bzip2-1.0.8-install_docs-1.patch
+PRE_CONFIGURE="sed -i "s@(PREFIX)/man@(PREFIX)/share/man@g" Makefile"
+CUSTOM_BUILD="sed -i 's@\(ln -s -f \)\$(PREFIX)/bin/@\1@' Makefile; make -f Makefile-libbz2_so && make clean && make"
+CUSTOM_INSTALL="make PREFIX=/usr DESTDIR="$STAGE" install; cp -av libbz2.so.* "$STAGE/usr/lib/"; ln -sfv libbz2.so.1.0.8 "$STAGE/usr/lib/libbz2.so"; cp -v bzip2-shared "$STAGE/usr/bin/bzip2"; rm -fv "$STAGE/usr/lib/libbz2.a""

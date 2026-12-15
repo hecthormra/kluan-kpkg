@@ -1,0 +1,10 @@
+NAME=alsa-utils
+VERSION=1.2.14
+SOURCE=alsa-utils-1.2.14.tar.bz2
+DEPS="alsa-lib ncurses"
+DESC="alsa-utils 1.2.14 - aplay, arecord, alsamixer, speaker-test (BLFS 12.4)"
+BUILD_SYSTEM=make
+BUILD_FLAGS=-j2
+CONFIGURE_FLAGS="--prefix=/usr --disable-alsaconf --disable-bat --disable-xmlto --with-curses=ncursesw"
+POST_INSTALL="set -e; mkdir -p /var/lib/alsa; ldconfig"
+NOTES="Fonte: https://www.alsa-project.org/files/pub/utils/alsa-utils-1.2.14.tar.bz2. --disable-alsaconf (incompativel com udev), --disable-bat (sem fftw), --with-curses=ncursesw. Use 'aplay -l' e 'speaker-test -c2' para testar a caixinha de som."

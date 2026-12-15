@@ -1,0 +1,8 @@
+NAME=which
+VERSION=2.23
+SOURCE=which-2.23.tar.gz
+DEPS=""
+DESC="Utilitario which"
+BUILD_SYSTEM=make
+CONFIGURE_FLAGS="--prefix=/usr"
+MAKEFLAGS=-j2

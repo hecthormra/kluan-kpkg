@@ -1,0 +1,9 @@
+NAME=make-ca
+VERSION=1.16.1
+SOURCE=make-ca-1.16.1.tar.gz
+DEPS="p11-kit"
+DESC="Gerador do trust store CA a partir do certdata.txt da Mozilla"
+BUILD_SYSTEM=custom
+CUSTOM_BUILD=":"
+CUSTOM_INSTALL="make install DESTDIR=$STAGE"
+POST_INSTALL="install -vdm755 /etc/ssl/local && /usr/sbin/make-ca -g && mkdir -pv /etc/profile.d && printf '%s\n' '# Begin /etc/profile.d/pythoncerts.sh' '' 'export _PIP_STANDALONE_CERT=/etc/pki/tls/certs/ca-bundle.crt' '' '# End /etc/profile.d/pythoncerts.sh' > /etc/profile.d/pythoncerts.sh && chmod 0644 /etc/profile.d/pythoncerts.sh"

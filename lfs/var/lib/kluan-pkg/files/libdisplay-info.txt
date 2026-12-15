@@ -1,0 +1,13 @@
+usr/bin/di-edid-decode
+usr/include/libdisplay-info/cta.h
+usr/include/libdisplay-info/cvt.h
+usr/include/libdisplay-info/displayid.h
+usr/include/libdisplay-info/displayid2.h
+usr/include/libdisplay-info/dmt.h
+usr/include/libdisplay-info/edid.h
+usr/include/libdisplay-info/gtf.h
+usr/include/libdisplay-info/info.h
+usr/lib/libdisplay-info.so
+usr/lib/libdisplay-info.so.0.3.0
+usr/lib/libdisplay-info.so.3
+usr/lib/pkgconfig/libdisplay-info.pc

@@ -1,0 +1,6 @@
+usr/include/fcft/fcft.h
+usr/include/fcft/stride.h
+usr/lib/libfcft.so
+usr/lib/libfcft.so.4
+usr/lib/libfcft.so.4.0.1
+usr/lib/pkgconfig/fcft.pc

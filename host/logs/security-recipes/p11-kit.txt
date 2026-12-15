@@ -1,0 +1,10 @@
+NAME=p11-kit
+VERSION=0.25.5
+SOURCE=p11-kit-0.25.5.tar.xz
+DEPS="libtasn1"
+DESC="PKCS#11 kit e trust store (dependencia do make-ca)"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D trust_paths=/etc/pki/anchors"
+BUILD_FLAGS=-j2
+PRE_CONFIGURE="sed '20,$ d' -i trust/trust-extract-compat && printf '%s\n' '# Copy existing anchor modifications to /etc/ssl/local' '/usr/libexec/make-ca/copy-trust-modifications' '' '# Update trust stores' '/usr/sbin/make-ca -r' >> trust/trust-extract-compat"
+POST_INSTALL="ln -sfv /usr/libexec/p11-kit/trust-extract-compat /usr/bin/update-ca-certificates && ln -sfv ./pkcs11/p11-kit-trust.so /usr/lib/libnssckbi.so && ldconfig"

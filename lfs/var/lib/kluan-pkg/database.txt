@@ -1,0 +1,151 @@
+# kpkg — banco de pacotes instalados
+# Formato: nome|versao|data_instalacao|arquivo_origem|dependencias_declaradas
+# Uma linha por pacote. Linhas iniciadas por # são ignoradas pelo gerenciador.
+man-pages|6.15|2026-11-28 00:04:01|/tmp/kluan-pkg/packages/man-pages-6.15.kpkg.tar.xz|
+iana-etc|20250807|2026-11-28 00:09:57|/tmp/kluan-pkg/packages/iana-etc-20250807.kpkg.tar.xz|
+glibc|2.42|2026-11-28 07:28:39|/tmp/kluan-pkg/packages/glibc-2.42.kpkg.tar.xz|linux-headers
+zlib|1.3.1|2026-11-28 11:29:25|/tmp/kluan-pkg/packages/zlib-1.3.1.kpkg.tar.xz|
+bzip2|1.0.8|2026-11-28 11:29:47|/tmp/kluan-pkg/packages/bzip2-1.0.8.kpkg.tar.xz|
+xz|5.8.1|2026-11-28 11:31:02|/tmp/kluan-pkg/packages/xz-5.8.1.kpkg.tar.xz|
+lz4|1.10.0|2026-11-28 11:32:20|/tmp/kluan-pkg/packages/lz4-1.10.0.kpkg.tar.xz|
+zstd|1.5.7|2026-11-28 11:38:15|/tmp/kluan-pkg/packages/zstd-1.5.7.kpkg.tar.xz|
+m4|1.4.20|2026-11-28 11:42:30|/tmp/kluan-pkg/packages/m4-1.4.20.kpkg.tar.xz|
+file|5.46|2026-11-28 11:45:12|/tmp/kluan-pkg/packages/file-5.46.kpkg.tar.xz|
+readline|8.3|2026-11-28 11:45:54|/tmp/kluan-pkg/packages/readline-8.3.kpkg.tar.xz|
+bc|7.0.3|2026-11-28 11:49:05|/tmp/kluan-pkg/packages/bc-7.0.3.kpkg.tar.xz|
+flex|2.6.4|2026-11-28 11:51:16|/tmp/kluan-pkg/packages/flex-2.6.4.kpkg.tar.xz|
+tcl|8.6.16|2026-11-28 12:00:07|/tmp/kluan-pkg/packages/tcl-8.6.16.kpkg.tar.xz|
+expect|5.45.4|2026-11-28 12:04:23|/tmp/kluan-pkg/packages/expect-5.45.4.kpkg.tar.xz|tcl
+dejagnu|1.6.3|2026-11-28 12:04:40|/tmp/kluan-pkg/packages/dejagnu-1.6.3.kpkg.tar.xz|expect tcl
+pkgconf|2.5.1|2026-11-28 12:05:06|/tmp/kluan-pkg/packages/pkgconf-2.5.1.kpkg.tar.xz|
+binutils|2.45|2026-11-28 12:26:28|/tmp/kluan-pkg/packages/binutils-2.45.kpkg.tar.xz|
+gmp|6.3.0|2026-11-28 12:30:20|/tmp/kluan-pkg/packages/gmp-6.3.0.kpkg.tar.xz|
+mpfr|4.2.2|2026-11-28 12:32:39|/tmp/kluan-pkg/packages/mpfr-4.2.2.kpkg.tar.xz|gmp
+mpc|1.3.1|2026-11-28 12:33:19|/tmp/kluan-pkg/packages/mpc-1.3.1.kpkg.tar.xz|gmp mpfr
+attr|2.5.2|2026-11-28 12:33:40|/tmp/kluan-pkg/packages/attr-2.5.2.kpkg.tar.xz|
+acl|2.3.2|2026-11-28 12:34:09|/tmp/kluan-pkg/packages/acl-2.3.2.kpkg.tar.xz|attr
+libcap|2.76|2026-11-28 12:34:25|/tmp/kluan-pkg/packages/libcap-2.76.kpkg.tar.xz|
+libxcrypt|4.4.38|2026-11-28 12:35:06|/tmp/kluan-pkg/packages/libxcrypt-4.4.38.kpkg.tar.xz|
+gcc|15.2.0|2026-11-28 17:24:56|/tmp/kluan-pkg/packages/gcc-15.2.0.kpkg.tar.xz|gmp mpfr mpc
+ncurses|6.5-20250809|2026-11-28 13:44:08|/tmp/kluan-pkg/packages/ncurses-6.5-20250809.kpkg.tar.xz|
+sed|4.9|2026-11-28 13:45:32|/tmp/kluan-pkg/packages/sed-4.9.kpkg.tar.xz|
+psmisc|23.7|2026-11-28 13:46:00|/tmp/kluan-pkg/packages/psmisc-23.7.kpkg.tar.xz|
+gettext|0.26|2026-11-28 14:04:31|/tmp/kluan-pkg/packages/gettext-0.26.kpkg.tar.xz|
+bison|3.8.2|2026-11-28 14:07:21|/tmp/kluan-pkg/packages/bison-3.8.2.kpkg.tar.xz|
+grep|3.12|2026-11-28 14:09:14|/tmp/kluan-pkg/packages/grep-3.12.kpkg.tar.xz|
+bash|5.3|2026-11-28 14:12:10|/tmp/kluan-pkg/packages/bash-5.3.kpkg.tar.xz|readline
+libtool|2.5.4|2026-11-28 14:12:39|/tmp/kluan-pkg/packages/libtool-2.5.4.kpkg.tar.xz|
+gdbm|1.26|2026-11-28 14:13:21|/tmp/kluan-pkg/packages/gdbm-1.26.kpkg.tar.xz|
+gperf|3.3|2026-11-28 14:14:03|/tmp/kluan-pkg/packages/gperf-3.3.kpkg.tar.xz|
+expat|2.7.1|2026-11-28 14:14:54|/tmp/kluan-pkg/packages/expat-2.7.1.kpkg.tar.xz|
+inetutils|2.6|2026-11-28 14:17:36|/tmp/kluan-pkg/packages/inetutils-2.6.kpkg.tar.xz|
+less|679|2026-11-28 14:18:14|/tmp/kluan-pkg/packages/less-679.kpkg.tar.xz|
+perl|5.42.0|2026-11-28 14:42:46|/tmp/kluan-pkg/packages/perl-5.42.0.kpkg.tar.xz|
+xml-parser|2.47|2026-11-28 14:43:02|/tmp/kluan-pkg/packages/xml-parser-2.47.kpkg.tar.xz|perl expat
+intltool|0.51.0|2026-11-28 14:43:10|/tmp/kluan-pkg/packages/intltool-0.51.0.kpkg.tar.xz|perl
+autoconf|2.72|2026-11-28 14:43:24|/tmp/kluan-pkg/packages/autoconf-2.72.kpkg.tar.xz|perl m4
+automake|1.18.1|2026-11-28 14:43:45|/tmp/kluan-pkg/packages/automake-1.18.1.kpkg.tar.xz|autoconf
+openssl|3.5.2|2026-11-28 15:12:55|/tmp/kluan-pkg/packages/openssl-3.5.2.kpkg.tar.xz|
+libelf|0.193|2026-11-28 17:51:53|/tmp/kluan-pkg/packages/libelf-0.193.kpkg.tar.xz|zlib
+libffi|3.5.2|2026-11-28 17:52:21|/tmp/kluan-pkg/packages/libffi-3.5.2.kpkg.tar.xz|
+python|3.13.7|2026-11-28 18:31:28|/tmp/kluan-pkg/packages/python-3.13.7.kpkg.tar.xz|
+flit-core|3.12.0|2026-11-28 18:31:39|/tmp/kluan-pkg/packages/flit-core-3.12.0.kpkg.tar.xz|python
+packaging|25.0|2026-11-28 18:31:47|/tmp/kluan-pkg/packages/packaging-25.0.kpkg.tar.xz|python flit-core
+wheel|0.46.1|2026-11-28 18:31:56|/tmp/kluan-pkg/packages/wheel-0.46.1.kpkg.tar.xz|python flit-core
+setuptools|80.9.0|2026-11-28 18:32:18|/tmp/kluan-pkg/packages/setuptools-80.9.0.kpkg.tar.xz|python
+ninja|1.13.1|2026-11-28 18:35:48|/tmp/kluan-pkg/packages/ninja-1.13.1.kpkg.tar.xz|python
+meson|1.8.3|2026-11-28 18:36:18|/tmp/kluan-pkg/packages/meson-1.8.3.kpkg.tar.xz|python ninja flit-core packaging
+kmod|34.2|2026-11-28 18:36:47|/tmp/kluan-pkg/packages/kmod-34.2.kpkg.tar.xz|meson ninja zlib
+coreutils|9.7|2026-11-28 18:44:06|/tmp/kluan-pkg/packages/coreutils-9.7.kpkg.tar.xz|attr acl
+diffutils|3.12|2026-11-28 18:46:16|/tmp/kluan-pkg/packages/diffutils-3.12.kpkg.tar.xz|
+gawk|5.3.2|2026-11-28 18:48:28|/tmp/kluan-pkg/packages/gawk-5.3.2.kpkg.tar.xz|
+findutils|4.10.0|2026-11-28 18:50:56|/tmp/kluan-pkg/packages/findutils-4.10.0.kpkg.tar.xz|
+groff|1.23.0|2026-11-28 18:54:30|/tmp/kluan-pkg/packages/groff-1.23.0.kpkg.tar.xz|
+gzip|1.14|2026-11-28 18:55:40|/tmp/kluan-pkg/packages/gzip-1.14.kpkg.tar.xz|
+iproute2|6.16.0|2026-11-28 18:57:18|/tmp/kluan-pkg/packages/iproute2-6.16.0.kpkg.tar.xz|
+kbd|2.8.0|2026-11-28 18:58:37|/tmp/kluan-pkg/packages/kbd-2.8.0.kpkg.tar.xz|meson ninja
+libpipeline|1.5.8|2026-11-28 18:59:38|/tmp/kluan-pkg/packages/libpipeline-1.5.8.kpkg.tar.xz|
+make|4.4.1|2026-11-28 19:00:25|/tmp/kluan-pkg/packages/make-4.4.1.kpkg.tar.xz|
+patch|2.8|2026-11-28 19:01:47|/tmp/kluan-pkg/packages/patch-2.8.kpkg.tar.xz|
+tar|1.35|2026-11-28 19:06:02|/tmp/kluan-pkg/packages/tar-1.35.kpkg.tar.xz|
+texinfo|7.2|2026-11-28 19:09:23|/tmp/kluan-pkg/packages/texinfo-7.2.kpkg.tar.xz|
+vim|9.1.1629|2026-11-28 19:15:59|/tmp/kluan-pkg/packages/vim-9.1.1629.kpkg.tar.xz|
+markupsafe|3.0.2|2026-11-28 19:16:15|/tmp/kluan-pkg/packages/markupsafe-3.0.2.kpkg.tar.xz|python
+jinja2|3.1.6|2026-11-28 19:16:26|/tmp/kluan-pkg/packages/jinja2-3.1.6.kpkg.tar.xz|python markupsafe
+man-db|2.13.1|2026-11-28 19:25:15|/tmp/kluan-pkg/packages/man-db-2.13.1.kpkg.tar.xz|groff libpipeline
+procps-ng|4.0.5|2026-11-28 19:26:35|/tmp/kluan-pkg/packages/procps-ng-4.0.5.kpkg.tar.xz|
+util-linux|2.41.1|2026-11-28 19:37:10|/tmp/kluan-pkg/packages/util-linux-2.41.1.kpkg.tar.xz|
+e2fsprogs|1.47.3|2026-11-28 19:40:34|/tmp/kluan-pkg/packages/e2fsprogs-1.47.3.kpkg.tar.xz|
+sysklogd|2.7.2|2026-11-28 19:40:53|/tmp/kluan-pkg/packages/sysklogd-2.7.2.kpkg.tar.xz|
+sysvinit|3.14|2026-11-28 19:41:02|/tmp/kluan-pkg/packages/sysvinit-3.14.kpkg.tar.xz|
+udev|257.8|2026-11-28 21:41:14|/tmp/kluan-pkg/packages/udev-257.8.kpkg.tar.xz|meson ninja libcap
+libxml2|2.14.5|2026-11-29 08:18:52|/tmp/kluan-pkg/packages/libxml2-2.14.5.kpkg.tar.xz|
+pcre2|10.45|2026-11-29 08:21:22|/tmp/kluan-pkg/packages/pcre2-10.45.kpkg.tar.xz|
+libpng|1.6.50|2026-11-29 08:22:03|/tmp/kluan-pkg/packages/libpng-1.6.50.kpkg.tar.xz|zlib
+freetype|2.13.3|2026-11-29 08:25:24|/tmp/kluan-pkg/packages/freetype-2.13.3.kpkg.tar.xz|zlib libpng
+fontconfig|2.17.1|2026-11-29 08:26:38|/tmp/kluan-pkg/packages/fontconfig-2.17.1.kpkg.tar.xz|expat freetype
+glib|2.84.4|2026-11-29 09:06:42|/tmp/kluan-pkg/packages/glib-2.84.4.kpkg.tar.xz|pcre2 libffi zlib
+fribidi|1.0.16|2026-11-29 09:06:55|/tmp/kluan-pkg/packages/fribidi-1.0.16.kpkg.tar.xz|
+harfbuzz|11.4.1|2026-11-29 09:16:44|/tmp/kluan-pkg/packages/harfbuzz-11.4.1.kpkg.tar.xz|glib freetype
+pixman|0.46.4|2026-11-29 09:17:51|/tmp/kluan-pkg/packages/pixman-0.46.4.kpkg.tar.xz|
+cairo|1.18.4|2026-11-29 09:19:29|/tmp/kluan-pkg/packages/cairo-1.18.4.kpkg.tar.xz|pixman libpng freetype fontconfig
+pango|1.56.4|2026-11-29 09:20:12|/tmp/kluan-pkg/packages/pango-1.56.4.kpkg.tar.xz|glib cairo harfbuzz fribidi
+wget|1.25.0|2026-11-29 09:26:12|/tmp/kluan-pkg/packages/wget-1.25.0.kpkg.tar.xz|openssl
+which|2.23|2026-11-29 09:26:21|/tmp/kluan-pkg/packages/which-2.23.kpkg.tar.xz|
+wayland|1.24.0|2026-11-29 09:26:42|/tmp/kluan-pkg/packages/wayland-1.24.0.kpkg.tar.xz|libxml2
+libpciaccess|0.17|2026-11-29 09:29:57|/tmp/kluan-pkg/packages/libpciaccess-0.17.kpkg.tar.xz|zlib
+mesa|25.1.8|2026-11-29 09:54:54|/tmp/kluan-pkg/packages/mesa-25.1.8.kpkg.tar.xz|libdrm wayland wayland-protocols
+xkeyboard-config|2.45|2026-11-29 09:55:10|/tmp/kluan-pkg/packages/xkeyboard-config-2.45.kpkg.tar.xz|
+libxkbcommon|1.11.0|2026-11-29 09:56:57|/tmp/kluan-pkg/packages/libxkbcommon-1.11.0.kpkg.tar.xz|xkeyboard-config wayland
+hwdata|0.398|2026-11-29 09:57:06|/tmp/kluan-pkg/packages/hwdata-0.398.kpkg.tar.xz|
+libdisplay-info|0.3.0|2026-11-29 09:57:17|/tmp/kluan-pkg/packages/libdisplay-info-0.3.0.kpkg.tar.xz|hwdata
+libliftoff|0.5.0|2026-11-29 09:57:24|/tmp/kluan-pkg/packages/libliftoff-0.5.0.kpkg.tar.xz|libdrm
+libevdev|1.14.0|2026-11-29 09:58:23|/tmp/kluan-pkg/packages/libevdev-1.14.0.kpkg.tar.xz|
+libinput|1.32.0|2026-11-29 10:02:14|/tmp/kluan-pkg/packages/libinput-1.32.0.kpkg.tar.xz|libevdev libdrm udev
+seatd|0.9.3|2026-11-29 10:02:23|/tmp/kluan-pkg/packages/seatd-0.9.3.kpkg.tar.xz|
+lcms2|2.17|2026-11-29 10:03:00|/tmp/kluan-pkg/packages/lcms2-2.17.kpkg.tar.xz|
+libdrm|2.4.134|2026-11-29 10:04:24|/tmp/kluan-pkg/packages/libdrm-2.4.134.kpkg.tar.xz|libpciaccess
+wayland-protocols|1.47|2026-11-29 10:06:24|/tmp/kluan-pkg/packages/wayland-protocols-1.47.kpkg.tar.xz|wayland
+wlroots|0.20.2|2026-11-29 10:07:17|/tmp/kluan-pkg/packages/wlroots-0.20.2.kpkg.tar.xz|wayland wayland-protocols libdrm mesa libinput libxkbcommon seatd libdisplay-info libliftoff pixman
+scenefx|0.5|2026-11-29 10:07:29|/tmp/kluan-pkg/packages/scenefx-0.5.kpkg.tar.xz|wlroots libdrm libxkbcommon pixman wayland wayland-protocols lcms2 mesa
+tllist|1.1.0|2026-11-29 10:08:38|/tmp/kluan-pkg/packages/tllist-1.1.0.kpkg.tar.xz|
+fcft|3.0.1|2026-11-29 10:14:46|/tmp/kluan-pkg/packages/fcft-3.0.1.kpkg.tar.xz|freetype fontconfig harfbuzz pixman wayland tllist
+foot|1.11.0|2026-11-29 10:17:17|/tmp/kluan-pkg/packages/foot-1.11.0.kpkg.tar.xz|wayland wayland-protocols libxkbcommon fcft tllist pixman fontconfig
+scdoc|1.11.2|2026-11-29 10:19:42|/tmp/kluan-pkg/packages/scdoc-1.11.2.kpkg.tar.xz|
+fuzzel|1.9.2|2026-11-29 10:21:30|/tmp/kluan-pkg/packages/fuzzel-1.9.2.kpkg.tar.xz|wayland wayland-protocols libxkbcommon fcft tllist cairo pango pixman scdoc
+cjson|1.7.19|2026-11-29 10:23:55|/tmp/kluan-pkg/packages/cjson-1.7.19.kpkg.tar.xz|
+mangowm|0.19.5|2026-11-29 10:25:01|/tmp/kluan-pkg/packages/mangowm-0.19.5.kpkg.tar.xz|wlroots scenefx wayland wayland-protocols libinput libxkbcommon pcre2 pixman cjson pango mesa
+jetbrains-mono-nerd|3.5.1|2026-11-29 10:39:12|/tmp/kluan-pkg/packages/jetbrains-mono-nerd-3.5.1.kpkg.tar.xz|
+libjpeg|9e|2026-11-29 13:11:46|/tmp/kluan-pkg/packages/libjpeg-9e.kpkg.tar.xz|
+atk|2.38.0|2026-11-29 13:13:47|/tmp/kluan-pkg/packages/atk-2.38.0.kpkg.tar.xz|glib
+libepoxy|1.5.10|2026-11-29 13:14:28|/tmp/kluan-pkg/packages/libepoxy-1.5.10.kpkg.tar.xz|mesa
+gtk3|3.24.43|2026-11-29 13:22:29|/tmp/kluan-pkg/packages/gtk3-3.24.43.kpkg.tar.xz|glib cairo pango gdk-pixbuf atk libepoxy wayland wayland-protocols libxkbcommon mesa iso-codes?
+gdk-pixbuf|2.42.12|2026-11-29 13:25:30|/tmp/kluan-pkg/packages/gdk-pixbuf-2.42.12.kpkg.tar.xz|glib libpng libjpeg
+netsurf|3.11|2026-11-29 13:35:17|/tmp/kluan-pkg/packages/netsurf-3.11.kpkg.tar.xz|gtk3 curl openssl libjpeg libpng
+zafiro-icons-dark|1.0|2026-11-29 13:35:45|/tmp/kluan-pkg/packages/zafiro-icons-dark-1.0.kpkg.tar.xz|
+doas|6.8.2|2026-11-29 13:42:39|/tmp/kluan-pkg/packages/doas-6.8.2.kpkg.tar.xz|
+user0-bash-config|1.0|2026-11-29 13:43:16|/tmp/kluan-pkg/packages/user0-bash-config-1.0.kpkg.tar.xz|
+libtasn1|4.20.0|2026-11-29 14:26:28|/tmp/kluan-pkg/packages/libtasn1-4.20.0.kpkg.tar.xz|
+p11-kit|0.25.5|2026-11-29 14:29:28|/tmp/kluan-pkg/packages/p11-kit-0.25.5.kpkg.tar.xz|libtasn1
+make-ca|1.16.1|2026-11-29 14:29:30|/tmp/kluan-pkg/packages/make-ca-1.16.1.kpkg.tar.xz|p11-kit
+curl|8.15.0|2026-11-29 14:37:20|/tmp/kluan-pkg/packages/curl-8.15.0.kpkg.tar.xz|openssl zlib
+cmake|3.31.6|2026-11-30 18:44:37|/tmp/kluan-pkg/packages/cmake-3.31.6.kpkg.tar.xz|gcc make zlib expat bzip2 xz curl ninja? python?
+fastfetch|2.71.0|2026-11-30 18:56:24|/tmp/kluan-pkg/packages/fastfetch-2.71.0.kpkg.tar.xz|zlib
+swaybg|1.2.2|2026-11-30 19:09:31|/tmp/kluan-pkg/packages/swaybg-1.2.2.kpkg.tar.xz|wayland wayland-protocols cairo gdk-pixbuf glib meson ninja scdoc?
+dbus|1.16.2|2026-11-30 20:07:46|/tmp/kluan-pkg/packages/dbus-1.16.2.kpkg.tar.xz|expat glib
+alsa-lib|1.2.14|2026-11-30 20:15:54|/tmp/kluan-pkg/packages/alsa-lib-1.2.14.kpkg.tar.xz|
+alsa-ucm-conf|1.2.14|2026-11-30 20:16:24|/tmp/kluan-pkg/packages/alsa-ucm-conf-1.2.14.kpkg.tar.xz|alsa-lib
+libsndfile|1.2.2|2026-11-30 20:22:30|/tmp/kluan-pkg/packages/libsndfile-1.2.2.kpkg.tar.xz|
+lua|5.4.8|2026-11-30 20:28:23|/tmp/kluan-pkg/packages/lua-5.4.8.kpkg.tar.xz|
+pipewire|1.4.7|2026-11-30 20:49:12|/tmp/kluan-pkg/packages/pipewire-1.4.7.kpkg.tar.xz|dbus alsa-lib libcap libsndfile elogind?? libpulse?? bluez?? gstreamer?? ffmpeg?? libcamera?? vulkan??
+wireplumber|0.5.10|2026-12-01 12:55:52|/tmp/kluan-pkg/packages/wireplumber-0.5.10.kpkg.tar.xz|pipewire glib lua elogind linux-pam?? polkit??
+pam|1.7.4|2026-12-01 13:10:16|/tmp/kluan-pkg/packages/pam-1.7.4.kpkg.tar.xz|libxcrypt gdbm gettext libeconf?? audit??
+elogind|255.17|2026-12-01 13:14:00|/tmp/kluan-pkg/packages/elogind-255.17.kpkg.tar.xz|libcap dbus pam acl?? audit?? polkit??
+shadow|4.18.0|2026-12-01 13:17:28|/tmp/kluan-pkg/packages/shadow-4.18.0.kpkg.tar.xz|libxcrypt
+fftw|3.3.10|2026-12-01 13:59:36|/tmp/kluan-pkg/packages/fftw-3.3.10.kpkg.tar.xz|
+iniparser|4.2.6|2026-12-01 13:59:41|/tmp/kluan-pkg/packages/iniparser-4.2.6.kpkg.tar.xz|cmake
+cava|1.0.0|2026-12-01 14:00:07|/tmp/kluan-pkg/packages/cava-1.0.0.kpkg.tar.xz|fftw iniparser alsa-lib pipewire ncurses sdl2?? mesa?? pulseaudio??
+cmatrix|2.0|2026-12-01 14:00:21|/tmp/kluan-pkg/packages/cmatrix-2.0.kpkg.tar.xz|ncurses
+htop|3.4.1|2026-12-01 14:01:23|/tmp/kluan-pkg/packages/htop-3.4.1.kpkg.tar.xz|ncurses lm-sensors? lsof? strace?
+btop|1.4.4|2026-12-01 14:08:50|/tmp/kluan-pkg/packages/btop-1.4.4.kpkg.tar.xz| lowdown? rocm-smi-lib?
+alsa-utils|1.2.14|2026-12-01 14:28:28|/tmp/kluan-pkg/packages/alsa-utils-1.2.14.kpkg.tar.xz|alsa-lib ncurses

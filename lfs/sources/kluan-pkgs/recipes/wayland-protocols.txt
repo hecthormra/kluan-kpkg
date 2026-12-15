@@ -1,0 +1,8 @@
+NAME=wayland-protocols
+VERSION=1.47
+SOURCE=wayland-protocols-1.47.tar.gz
+DEPS="wayland"
+DESC="Protocolos Wayland extras"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release"
+BUILD_FLAGS=-j2

@@ -1,0 +1,11 @@
+NAME=glibc
+VERSION=2.42
+SOURCE=glibc-2.42.tar.xz
+DEPS="linux-headers"
+DESC="Biblioteca C padrão"
+BUILD_SYSTEM=auto
+BUILD_OUT_DIR=build
+PATCHES=glibc-2.42-fhs-1.patch
+PRE_CONFIGURE="mkdir -p "$WORK/build"; echo "rootsbindir=/usr/sbin" > "$WORK/build/configparms""
+POST_CONFIGURE="sed '/test-installation/s@$(PERL)@echo not running@' -i Makefile"
+CONFIGURE_FLAGS="--prefix=/usr --disable-werror --disable-nscd libc_cv_slibdir=/usr/lib --enable-stack-protector=strong --enable-kernel=5.4"

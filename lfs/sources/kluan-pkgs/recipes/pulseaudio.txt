@@ -1,0 +1,9 @@
+NAME=pulseaudio
+VERSION=17.0
+SOURCE=pulseaudio-17.0.tar.xz
+DEPS="gdbm glib libcap alsa-lib dbus libsndfile speexdsp"
+DESC="PulseAudio 17.0 - servidor de som (meson, GCC puro, sem bluez/docs/testes)"
+BUILD_SYSTEM=meson
+MESON_BUILD_DIR=build
+CONF_FLAGS="--prefix=/usr --buildtype=release -D database=gdbm -D doxygen=false -D bluez5=disabled -D tests=false"
+POST_INSTALL="rm -f /usr/share/dbus-1/system.d/pulseaudio-system.conf"

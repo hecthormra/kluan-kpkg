@@ -1,0 +1,6 @@
+NAME=gdbm
+VERSION=1.26
+SOURCE=gdbm-1.26.tar.gz
+DESC="Biblioteca de banco de dados GNU"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --enable-libgdbm-compat"

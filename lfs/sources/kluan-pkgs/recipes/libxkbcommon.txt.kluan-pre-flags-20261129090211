@@ -1,0 +1,9 @@
+NAME=libxkbcommon
+VERSION=1.11.0
+SOURCE=libxkbcommon-1.11.0.tar.gz
+DEPS="xkeyboard-config wayland"
+DESC="Biblioteca de teclado XKB para Wayland"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D enable-wayland=true -D enable-x11=false -D enable-docs=false -D xkb-config-root=/usr/share/X11/xkb"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

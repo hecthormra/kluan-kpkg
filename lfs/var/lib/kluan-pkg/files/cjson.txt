@@ -1,0 +1,8 @@
+usr/include/cjson/cJSON.h
+usr/include/cjson/cJSON_Utils.h
+usr/lib/libcjson.so
+usr/lib/libcjson.so.1
+usr/lib/libcjson.so.1.7.19
+usr/lib/libcjson_utils.so
+usr/lib/libcjson_utils.so.1
+usr/lib/libcjson_utils.so.1.7.19

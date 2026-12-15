@@ -1,0 +1,7 @@
+NAME=jinja2
+VERSION=3.1.6
+SOURCE=jinja2-3.1.6.tar.gz
+DEPS="python markupsafe"
+DESC="Motor de templates Python"
+BUILD_SYSTEM=python
+PY_PACKAGE=Jinja2

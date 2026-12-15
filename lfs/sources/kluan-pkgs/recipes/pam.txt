@@ -1,0 +1,18 @@
+NAME=pam
+VERSION=1.7.4
+SOURCE=Linux-PAM-1.7.4.tar.xz
+DEPS="libxcrypt gdbm gettext"
+OPTIONAL_DEPS="libeconf? audit?"
+DESC="Linux-PAM 1.7.4 - modulos PAM (meson, GCC, integrado ao elogind)"
+BUILD_SYSTEM=meson
+MESON_BUILD_DIR=build
+BUILD_FLAGS=-j2
+# NOTA: o nome do pacote e 'pam' (nao 'linux-pam') porque o kpkg bloqueia
+# qualquer nome linux* como "kernel manual".
+# -D logind=disabled e -D elogind=enabled SÃO obrigatórios aqui:
+# /usr/lib/pkgconfig/libsystemd.pc é um symlink para libelogind.pc, e sem isso
+# o meson escolheria o caminho systemd. PAM 1.7.4 detecta libelogind >= 254.
+# docs/audit/econf/selinux/nis/openssl desligados (deps ausentes neste sistema).
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D docdir=/usr/share/doc/Linux-PAM-1.7.4 -D docs=disabled -D logind=disabled -D elogind=enabled -D audit=disabled -D econf=disabled -D selinux=disabled -D nis=disabled -D openssl=disabled -D examples=false -D xtests=false"
+POST_INSTALL="set -e; chmod -v 4755 /usr/sbin/unix_chkpwd; rmdir /usr/lib/systemd 2>/dev/null || true; ldconfig"
+NOTES="Ordem obrigatória: 1) instalar pam (elogind 255 JA instalado, mesmo sem PAM); 2) recompilar elogind com -D pam=enabled; 3) reinstalar shadow para /bin/login usar libpam; 4) rodar install-pam-config; 5) relogar no tty1 e checar loginctl. Fonte: /sources/kluan-pkgs/sources/Linux-PAM-1.7.4.tar.xz. Meson validado: libelogind 255 detectado."

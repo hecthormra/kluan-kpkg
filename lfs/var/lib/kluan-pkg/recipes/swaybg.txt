@@ -1,0 +1,9 @@
+NAME=swaybg
+VERSION=1.2.2
+SOURCE=swaybg-1.2.2.tar.gz
+DEPS="wayland wayland-protocols cairo gdk-pixbuf glib meson ninja"
+OPTIONAL_DEPS="scdoc"
+DESC="swaybg 1.2.2 - wallpaper para compositores Wayland (meson, GCC puro)"
+BUILD_SYSTEM=meson
+MESON_BUILD_DIR=build
+CONF_FLAGS="--prefix=/usr --buildtype=release"

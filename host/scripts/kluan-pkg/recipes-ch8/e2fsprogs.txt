@@ -1,0 +1,7 @@
+NAME=e2fsprogs
+VERSION=1.47.3
+SOURCE=e2fsprogs-1.47.3.tar.gz
+DESC="Utilitários de sistemas de arquivos ext"
+BUILD_SYSTEM=auto
+BUILD_OUT_DIR=build
+CONFIGURE_FLAGS="--prefix=/usr --sysconfdir=/etc --enable-elf-shlibs --disable-libblkid --disable-libuuid --disable-uuidd --disable-fsck"

@@ -1,0 +1,10 @@
+etc/mango/config.conf
+etc/mango/config.toml
+usr/bin/mango
+usr/bin/mangonag
+usr/bin/mmsg
+usr/lib/systemd/user/mango-session.target
+usr/share/man/man1/mangonag.1
+usr/share/man/man1/mmsg.1
+usr/share/wayland-sessions/mango.desktop
+usr/share/xdg-desktop-portal/mango-portals.conf

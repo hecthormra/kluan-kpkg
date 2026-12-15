@@ -1,0 +1,7 @@
+NAME=grep
+VERSION=3.12
+SOURCE=grep-3.12.tar.xz
+DESC="Busca de texto"
+BUILD_SYSTEM=auto
+PRE_CONFIGURE="sed -i "s/echo/#echo/" src/egrep.sh"
+CONFIGURE_FLAGS="--prefix=/usr"

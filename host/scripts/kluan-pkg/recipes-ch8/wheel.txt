@@ -1,0 +1,7 @@
+NAME=wheel
+VERSION=0.46.1
+SOURCE=wheel-0.46.1.tar.gz
+DEPS="python flit-core"
+DESC="Ferramenta de build de wheels Python"
+BUILD_SYSTEM=python
+PY_PACKAGE=wheel

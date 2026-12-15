@@ -1,0 +1,2 @@
+usr/bin/cmatrix
+usr/share/man/man1/cmatrix.1

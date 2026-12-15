@@ -1,0 +1,7 @@
+NAME=mpfr
+VERSION=4.2.2
+SOURCE=mpfr-4.2.2.tar.xz
+DEPS="gmp"
+DESC="Biblioteca de aritmética de ponto flutuante"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --enable-thread-safe --docdir=/usr/share/doc/mpfr-4.2.2"

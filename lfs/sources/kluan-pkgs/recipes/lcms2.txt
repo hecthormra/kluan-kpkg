@@ -1,0 +1,9 @@
+NAME=lcms2
+VERSION=2.17
+SOURCE=lcms2-2.17.tar.gz
+DEPS=""
+DESC="Biblioteca de gerenciamento de cores LittleCMS"
+BUILD_SYSTEM=make
+CONFIGURE_FLAGS="--prefix=/usr --disable-static"
+MAKEFLAGS=-j2
+POST_INSTALL="ldconfig"

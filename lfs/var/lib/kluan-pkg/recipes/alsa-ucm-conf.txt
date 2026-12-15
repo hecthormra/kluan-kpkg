@@ -1,0 +1,8 @@
+NAME=alsa-ucm-conf
+VERSION=1.2.14
+SOURCE=alsa-ucm-conf-1.2.14.tar.bz2
+DEPS="alsa-lib"
+DESC="ALSA UCM configuration files 1.2.14 (arquivos de configuracao de audio)"
+BUILD_SYSTEM=custom
+CUSTOM_BUILD=":"
+CUSTOM_INSTALL="install -d $STAGE/usr/share/alsa && cp -a ucm2 $STAGE/usr/share/alsa/"

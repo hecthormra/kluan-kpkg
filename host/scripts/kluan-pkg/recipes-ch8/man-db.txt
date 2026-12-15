@@ -1,0 +1,7 @@
+NAME=man-db
+VERSION=2.13.1
+SOURCE=man-db-2.13.1.tar.xz
+DEPS="groff libpipeline"
+DESC="Visualizador de páginas de manual"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --docdir=/usr/share/doc/man-db-2.13.1 --sysconfdir=/etc --disable-setuid --enable-cache-owner=bin --with-browser=/usr/bin/lynx --with-vgrind=/usr/bin/vgrind --with-grap=/usr/bin/grap --with-systemdtmpfilesdir= --with-systemdsystemunitdir="

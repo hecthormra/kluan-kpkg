@@ -1,0 +1,9 @@
+NAME=pango
+VERSION=1.56.4
+SOURCE=pango-1.56.4.tar.xz
+DEPS="glib cairo harfbuzz fribidi"
+DESC="Biblioteca de layout de texto Pango"
+BUILD_SYSTEM=meson
+CONF_FLAGS="--prefix=/usr --buildtype=release -D introspection=disabled -D gtk_doc=false -D documentation=false -D build-testsuite=false -D build-examples=false"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

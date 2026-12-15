@@ -1,0 +1,16 @@
+=== instalacao atomica do kpkg (2026-11-28 09:21:47) ===
+inode_antes=1322514
+sha_antes=9a5c944d047c8489c90f5f6a8332b5e27265c847e940a35d621be0cb8a5f2921
+temporario=/mnt/lfs/usr/local/sbin/.kpkg.7dYgds
+bash_n_temporario=OK
+inode_depois=1364509
+sha_depois=8b7a84e87c8a641bab5fd2a58c09ac43277720e265313710eb56406513240e03
+bash_n_final=OK
+--- marcadores POST_INSTALL no kpkg instalado
+233:    post_install=$(get_field POST_INSTALL "$pkginfo")
+235:        # POST_INSTALL so pode atuar na raiz do chroot do LFS. Marcadores
+241:            die "POST_INSTALL abortado: destino nao e a raiz do chroot LFS"
+243:        phase "Running POST_INSTALL"
+244:        (cd / && bash -c "$post_install") || die "POST_INSTALL falhou"
+304:    post_install=$(get_field POST_INSTALL "$recipe")
+592:        [ -n "$post_install" ] && printf 'POST_INSTALL=%s\n' "$post_install"

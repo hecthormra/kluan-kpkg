@@ -1,0 +1,17 @@
+usr/include/syslog/syslog.h
+usr/lib/libsyslog.la
+usr/lib/libsyslog.so
+usr/lib/libsyslog.so.0
+usr/lib/libsyslog.so.0.2.0
+usr/lib/pkgconfig/libsyslog.pc
+usr/sbin/syslogd
+usr/share/doc/sysklogd-2.7.2/ChangeLog.md
+usr/share/doc/sysklogd-2.7.2/LICENSE
+usr/share/doc/sysklogd-2.7.2/README.md
+usr/share/doc/sysklogd-2.7.2/example/README.md
+usr/share/doc/sysklogd-2.7.2/example/example.c
+usr/share/doc/sysklogd-2.7.2/example/example.mk
+usr/share/doc/sysklogd-2.7.2/syslog.conf
+usr/share/man/man3/syslogp.3
+usr/share/man/man5/syslog.conf.5
+usr/share/man/man8/syslogd.8

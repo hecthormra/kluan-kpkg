@@ -1,0 +1,8 @@
+NAME=foot
+VERSION=1.9.2
+SOURCE=foot-1.9.2.tar.xz
+DEPS="wayland wayland-protocols libxkbcommon fcft tllist pixman fontconfig"
+DESC="Terminal Wayland foot"
+BUILD_SYSTEM=meson
+CONF_FLAGS="--prefix=/usr --buildtype=release -D docs=disabled -D terminfo=enabled"
+BUILD_FLAGS=-j2

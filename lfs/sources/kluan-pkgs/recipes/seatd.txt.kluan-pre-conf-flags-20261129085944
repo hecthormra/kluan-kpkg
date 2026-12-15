@@ -1,0 +1,9 @@
+NAME=seatd
+VERSION=0.9.3
+SOURCE=seatd-0.9.3.tar.xz
+DEPS=""
+DESC="Gerenciador de sessao seatd e libseat"
+BUILD_SYSTEM=meson
+CONF_FLAGS="--prefix=/usr --buildtype=release -D libseat-logind=disabled -D libseat-seatd=enabled -D server=enabled -D examples=disabled -D man-pages=disabled"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

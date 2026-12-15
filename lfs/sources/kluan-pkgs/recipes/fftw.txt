@@ -1,0 +1,12 @@
+NAME=fftw
+VERSION=3.3.10
+SOURCE=fftw-3.3.10.tar.gz
+DEPS=""
+DESC="fftw 3.3.10 - biblioteca FFT (BLFS 12.4, precisao dupla)"
+# Forcado 'make': a fonte traz um CMakeLists.txt secundario e o auto detectaria
+# cmake, que nao entende as flags autotools --enable-* abaixo.
+BUILD_SYSTEM=make
+BUILD_FLAGS=-j2
+CONFIGURE_FLAGS="--prefix=/usr --enable-shared --disable-static --enable-threads --enable-sse2 --enable-avx --enable-avx2"
+POST_INSTALL="ldconfig"
+NOTES="BLFS 12.4 constroi fftw 3 vezes (double, float -lf e long double -l). Aqui so a precisao dupla: e o que o cava 1.0.0 usa (AC_CHECK_LIB(fftw3, fftw_execute)). Se depois precisar de libfftw3f/libfftw3l, criar receitas separadas com --enable-float / --enable-long-double."

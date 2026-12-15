@@ -1,0 +1,11 @@
+NAME=dbus
+VERSION=1.16.2
+SOURCE=dbus-1.16.2.tar.xz
+DEPS="expat glib"
+DESC="D-Bus 1.16.2 - barramento de mensagens (meson, sem systemd, GCC puro)"
+BUILD_SYSTEM=meson
+MESON_BUILD_DIR=build
+# kpkg le CONFIGURE_FLAGS (nao CONF_FLAGS). sysconfdir/localstatedir explicitos
+# para o system.conf apontar para /var/run/dbus (e nao /var/local/run/dbus).
+CONFIGURE_FLAGS="--prefix=/usr --sysconfdir=/etc --localstatedir=/var --libdir=/usr/lib --buildtype=release --wrap-mode=nofallback -D systemd=disabled"
+POST_INSTALL="set -e; chown root:messagebus /usr/libexec/dbus-daemon-launch-helper; chmod 4750 /usr/libexec/dbus-daemon-launch-helper; dbus-uuidgen --ensure; [ -f /etc/machine-id ] || install -D -m644 /var/lib/dbus/machine-id /etc/machine-id; bs=/sources/kluan-pkgs/sources/blfs-bootscripts-20250225.tar.xz; [ -f $bs ] || curl -fL --retry 3 -o $bs https://anduin.linuxfromscratch.org/BLFS/blfs-bootscripts/blfs-bootscripts-20250225.tar.xz; t=$(mktemp -d); tar -xf $bs -C $t; make -C $t/blfs-bootscripts-20250225 install-dbus; rm -rf $t; ldconfig"

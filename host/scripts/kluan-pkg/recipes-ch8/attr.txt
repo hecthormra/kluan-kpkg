@@ -1,0 +1,6 @@
+NAME=attr
+VERSION=2.5.2
+SOURCE=attr-2.5.2.tar.gz
+DESC="Utilitários de atributos estendidos"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --sysconfdir=/etc --docdir=/usr/share/doc/attr-2.5.2"

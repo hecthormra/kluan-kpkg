@@ -1,0 +1,9 @@
+NAME=libpng
+VERSION=1.6.50
+SOURCE=libpng-1.6.50.tar.xz
+DEPS="zlib"
+DESC="Biblioteca de imagens PNG"
+BUILD_SYSTEM=make
+CONFIGURE_FLAGS="--prefix=/usr --disable-static"
+MAKEFLAGS=-j2
+POST_INSTALL="ldconfig"

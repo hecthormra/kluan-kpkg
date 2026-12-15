@@ -1,0 +1,15 @@
+NAME=cava
+VERSION=1.0.0
+SOURCE=cava-1.0.0.tar.gz
+DEPS="fftw iniparser alsa-lib pipewire ncurses"
+OPTIONAL_DEPS="sdl2? mesa? pulseaudio?"
+DESC="cava 1.0.0 - visualizador de audio de terminal (SLFS/GLFS, com PipeWire)"
+# Forcado 'make': a fonte traz CMakeLists.txt secundario, mas a instalacao
+# oficial do SLFS e autotools (./configure && make).
+BUILD_SYSTEM=make
+BUILD_FLAGS=-j2
+# Entradas: ALSA + PipeWire (ja instalados). Pulse desligado: nao ha libpulse
+# (o pipewire-pulse e' so o servidor, nao a biblioteca cliente).
+# Saida: terminal ncurses; SDL/OpenGL desligados (sem SDL2 e sem GL neste sistema).
+CONFIGURE_FLAGS="--prefix=/usr --disable-input-pulse --disable-output-sdl --disable-output-sdl-glsl"
+NOTES="Fonte: https://github.com/karlstav/cava/releases/download/1.0.0/cava-1.0.0.tar.gz. Requer fftw3 e iniparser. O SLFS 12.4 listava cava-0.10.4; esta receita usa 1.0.0 (atual, compativel com pipewire 1.4.7). Para usar: cava -p /usr/share/cava/example_files/config (ou so 'cava'), com XDG_RUNTIME_DIR da sessao."

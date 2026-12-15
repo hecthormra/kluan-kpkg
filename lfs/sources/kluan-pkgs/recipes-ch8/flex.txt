@@ -1,0 +1,8 @@
+NAME=flex
+VERSION=2.6.4
+SOURCE=flex-2.6.4.tar.gz
+DESC="Gerador de analisadores léxicos"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --docdir=/usr/share/doc/flex-2.6.4 --disable-static"
+POST_INSTALL="set -e; ln -sfv flex /usr/bin/lex; if [ -e /usr/share/man/man1/flex.1 ]; then ln -sfv flex.1 /usr/share/man/man1/lex.1; else printf 'AVISO: flex.1 ausente; lex.1 nao criado\n'; fi"
+NOTES="POST_INSTALL reproduz os links de compatibilidade lex/lex.1 do LFS 12.4 8.15. Guard de chroot do kpkg."

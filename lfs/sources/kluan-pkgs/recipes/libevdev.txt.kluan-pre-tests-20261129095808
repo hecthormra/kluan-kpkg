@@ -1,0 +1,7 @@
+NAME=libevdev
+VERSION=1.14.0
+SOURCE=libevdev-1.14.0.tar.xz
+DEPS=""
+DESC="Biblioteca de eventos de entrada evdev"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D documentation=disabled"

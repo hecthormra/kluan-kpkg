@@ -1,0 +1,7 @@
+NAME=findutils
+VERSION=4.10.0
+SOURCE=findutils-4.10.0.tar.xz
+DEPS=glibc
+DESC=Utilitários find/locate
+CONFIGURE_FLAGS="--prefix=/usr --localstatedir=/var/lib/locate"
+BUILD_SYSTEM=auto

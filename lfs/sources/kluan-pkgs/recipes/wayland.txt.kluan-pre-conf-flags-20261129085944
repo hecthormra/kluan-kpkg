@@ -1,0 +1,9 @@
+NAME=wayland
+VERSION=1.24.0
+SOURCE=wayland-1.24.0.tar.xz
+DEPS="libxml2"
+DESC="Protocolo e bibliotecas Wayland"
+BUILD_SYSTEM=meson
+CONF_FLAGS="--prefix=/usr --buildtype=release -D documentation=false"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

@@ -1,0 +1,7 @@
+NAME=gmp
+VERSION=6.3.0
+SOURCE=gmp-6.3.0.tar.xz
+DESC="Biblioteca de aritmética de precisão arbitrária"
+BUILD_SYSTEM=auto
+PRE_CONFIGURE="sed -i '/long long t1;/,+1s/()/(...)/' configure"
+CONFIGURE_FLAGS="--prefix=/usr --enable-cxx --disable-static --docdir=/usr/share/doc/gmp-6.3.0"

@@ -1,0 +1,9 @@
+usr/bin/file
+usr/include/magic.h
+usr/lib/libmagic.a
+usr/lib/libmagic.la
+usr/lib/pkgconfig/libmagic.pc
+usr/share/man/man1/file.1
+usr/share/man/man3/libmagic.3
+usr/share/man/man4/magic.4
+usr/share/misc/magic.mgc

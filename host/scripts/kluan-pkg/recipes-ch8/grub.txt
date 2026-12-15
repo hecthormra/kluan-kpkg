@@ -1,0 +1,9 @@
+NAME=grub
+VERSION=2.12
+SOURCE=grub-2.12.tar.xz
+DEPS="gettext bison"
+DESC="Bootloader GRUB"
+BUILD_SYSTEM=auto
+PRE_CONFIGURE="echo depends bli part_gpt > grub-core/extra_deps.lst"
+CONFIGURE_FLAGS="--prefix=/usr --sysconfdir=/etc --disable-efiemu --disable-werror"
+NOTES="Instalação no ESP (grub-install/grub-mkconfig) é manual; kpkg apenas instala arquivos."

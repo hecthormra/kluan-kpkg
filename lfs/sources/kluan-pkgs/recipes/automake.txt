@@ -1,0 +1,7 @@
+NAME=automake
+VERSION=1.18.1
+SOURCE=automake-1.18.1.tar.xz
+DEPS="autoconf"
+DESC="Gerador de Makefiles"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --docdir=/usr/share/doc/automake-1.18.1"

@@ -1,0 +1,10 @@
+NAME=tcl
+VERSION=8.6.16
+SOURCE=tcl8.6.16-src.tar.gz
+DESC="Linguagem Tcl"
+BUILD_SYSTEM=auto
+BUILD_DIR=unix
+CONFIGURE_FLAGS="--prefix=/usr --mandir=/usr/share/man --disable-rpath"
+INSTALL_TARGET="install install-private-headers"
+POST_INSTALL="set -e; chmod 644 /usr/lib/libtclstub8.6.a; chmod u+w /usr/lib/libtcl8.6.so; ln -sfv tclsh8.6 /usr/bin/tclsh; if [ -e /usr/share/man/man3/Thread.3 ] && [ ! -e /usr/share/man/man3/Tcl_Thread.3 ]; then mv -v /usr/share/man/man3/Thread.3 /usr/share/man/man3/Tcl_Thread.3; fi"
+NOTES="install-private-headers obrigatorio para o configure do Expect. POST_INSTALL reproduz LFS 12.4 8.16. Guard de chroot do kpkg; paginas HTML opcionais nao incluidas."

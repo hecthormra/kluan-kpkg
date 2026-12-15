@@ -1,0 +1,7 @@
+NAME=gzip
+VERSION=1.14
+SOURCE=gzip-1.14.tar.xz
+DEPS=glibc
+DESC=Compressor gzip
+CONFIGURE_FLAGS="--prefix=/usr"
+BUILD_SYSTEM=auto

@@ -1,0 +1,6 @@
+NAME=sysvinit
+VERSION=3.14
+SOURCE=sysvinit-3.14.tar.xz
+DESC="Inicialização SysV"
+BUILD_SYSTEM=auto
+PATCHES=sysvinit-3.14-consolidated-1.patch

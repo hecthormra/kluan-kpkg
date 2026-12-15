@@ -1,0 +1,9 @@
+NAME=libdisplay-info
+VERSION=0.3.0
+SOURCE=libdisplay-info-0.3.0.tar.xz
+DEPS="hwdata"
+DESC="Biblioteca de informacao de display EDID"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

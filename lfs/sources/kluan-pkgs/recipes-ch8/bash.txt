@@ -1,0 +1,7 @@
+NAME=bash
+VERSION=5.3
+SOURCE=bash-5.3.tar.gz
+DEPS="readline"
+DESC="Shell Bourne Again"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --without-bash-malloc --with-installed-readline --docdir=/usr/share/doc/bash-5.3"

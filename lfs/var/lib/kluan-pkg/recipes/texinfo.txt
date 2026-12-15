@@ -1,0 +1,7 @@
+NAME=texinfo
+VERSION=7.2
+SOURCE=texinfo-7.2.tar.xz
+DESC="Sistema de documentação GNU"
+BUILD_SYSTEM=auto
+PRE_CONFIGURE="sed 's/! $output_file eq/$output_file ne/' -i tp/Texinfo/Convert/*.pm"
+CONFIGURE_FLAGS="--prefix=/usr"

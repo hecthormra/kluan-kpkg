@@ -1,0 +1,7 @@
+NAME=gawk
+VERSION=5.3.2
+SOURCE=gawk-5.3.2.tar.xz
+DESC="Processador GNU AWK"
+BUILD_SYSTEM=auto
+PRE_CONFIGURE="sed -i 's/extras//' Makefile.in"
+CONFIGURE_FLAGS="--prefix=/usr"

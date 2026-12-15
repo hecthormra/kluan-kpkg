@@ -1,0 +1,9 @@
+NAME=libxml2
+VERSION=2.14.5
+SOURCE=libxml2-2.14.5.tar.xz
+DEPS=""
+DESC="Biblioteca XML usada por Wayland e ferramentas BLFS"
+BUILD_SYSTEM=make
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --with-history --without-python"
+MAKEFLAGS=-j2
+POST_INSTALL="ldconfig"

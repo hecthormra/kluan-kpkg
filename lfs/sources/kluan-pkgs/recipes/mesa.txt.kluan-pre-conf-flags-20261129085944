@@ -1,0 +1,9 @@
+NAME=mesa
+VERSION=25.1.8
+SOURCE=mesa-25.1.8.tar.xz
+DEPS="libdrm wayland wayland-protocols"
+DESC="Mesa 3D GCC-only (crocus + softpipe, sem LLVM)"
+BUILD_SYSTEM=meson
+CONF_FLAGS="--prefix=/usr --buildtype=release -D llvm=false -D gallium-drivers=crocus,softpipe -D vulkan-drivers= -D platforms=wayland -D glx=disabled -D gbm=true -D egl=true -D gles1=false -D gles2=true -D glvnd=false -D tools= -D build-tests=false -D xmlconfig=false -D zstd=false"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

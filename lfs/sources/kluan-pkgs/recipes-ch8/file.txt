@@ -1,0 +1,6 @@
+NAME=file
+VERSION=5.46
+SOURCE=file-5.46.tar.gz
+DESC="Identificação de tipos de arquivo"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr"

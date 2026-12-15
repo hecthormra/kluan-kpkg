@@ -1,0 +1,9 @@
+NAME=harfbuzz
+VERSION=11.4.1
+SOURCE=harfbuzz-11.4.1.tar.xz
+DEPS="glib freetype"
+DESC="Motor de formatacao de texto HarfBuzz"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D docs=disabled -D tests=disabled"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

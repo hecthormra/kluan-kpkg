@@ -1,0 +1,8 @@
+NAME=zafiro-icons-dark
+VERSION=1.0
+SOURCE=zafiro-icons-dark-1.0.tar.xz
+DEPS=""
+DESC="Tema de icones Zafiro-Icons-Dark com hicolor e Adwaita de fallback"
+BUILD_SYSTEM=custom
+CUSTOM_INSTALL="cp -a usr/. $DESTDIR/usr/"
+POST_INSTALL="gtk-update-icon-cache -q -f -t /usr/share/icons/Zafiro-Icons-Dark 2>/dev/null || true; gtk-update-icon-cache -q -f -t /usr/share/icons/hicolor 2>/dev/null || true; gtk-update-icon-cache -q -f -t /usr/share/icons/Adwaita 2>/dev/null || true; install -d /etc/gtk-3.0 && printf '[Settings]\ngtk-icon-theme-name=Zafiro-icons-Dark\n' > /etc/gtk-3.0/settings.ini && chmod 0644 /etc/gtk-3.0/settings.ini && install -d -o user0 -g user0 /home/user0/.config && chown user0:user0 /home/user0/.config && install -d -o user0 -g user0 /home/user0/.config/gtk-3.0 && printf '[Settings]\ngtk-icon-theme-name=Zafiro-Icons-Dark\ngtk-theme-name=Adwaita-dark\ngtk-application-prefer-dark-theme=true\n' > /home/user0/.config/gtk-3.0/settings.ini && chown user0:user0 /home/user0/.config/gtk-3.0/settings.ini"

@@ -1,0 +1,8 @@
+NAME=tllist
+VERSION=1.1.0
+SOURCE=tllist-1.1.0.tar.xz
+DEPS=""
+DESC="Listas ligadas tipadas usadas por foot/fuzzel"
+BUILD_SYSTEM=meson
+CONF_FLAGS="--prefix=/usr --buildtype=release"
+BUILD_FLAGS=-j2

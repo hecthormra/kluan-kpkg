@@ -1,0 +1,2 @@
+# Este arquivo só existe no sistema LFS de destino.
+# A presença dele autoriza o uso do kpkg.

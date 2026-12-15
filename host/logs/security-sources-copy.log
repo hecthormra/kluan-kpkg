@@ -1,0 +1,12 @@
+=== corrigindo destino das fontes 2026-11-29 14:25:27 ===
+=== LFS fontes
+-rw-r--r-- 1 root root 1783873 nov 29 14:25 /mnt/lfs/sources/kluan-pkgs/sources/libtasn1-4.20.0.tar.gz
+-rw-r--r-- 1 root root   38185 nov 29 14:25 /mnt/lfs/sources/kluan-pkgs/sources/make-ca-1.16.1.tar.gz
+-rw-r--r-- 1 root root 1002056 nov 29 14:25 /mnt/lfs/sources/kluan-pkgs/sources/p11-kit-0.25.5.tar.xz
+=== LFS receitas
+-rw-r--r-- 1 root root 229 nov 29 14:25 /mnt/lfs/sources/kluan-pkgs/recipes/libtasn1.txt
+-rw-r--r-- 1 root root 561 nov 29 14:25 /mnt/lfs/sources/kluan-pkgs/recipes/make-ca.txt
+-rw-r--r-- 1 root root 680 nov 29 14:25 /mnt/lfs/sources/kluan-pkgs/recipes/p11-kit.txt
+=== host /sources removido
+ls: não foi possível acessar '/sources': Arquivo ou diretório inexistente
+SECURITY_SOURCES_FIXED=1

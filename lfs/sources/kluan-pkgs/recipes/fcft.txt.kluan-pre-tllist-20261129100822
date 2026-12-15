@@ -1,0 +1,9 @@
+NAME=fcft
+VERSION=3.3.3
+SOURCE=fcft-3.3.3.tar.xz
+DEPS="freetype fontconfig harfbuzz pixman wayland"
+DESC="Biblioteca de fontes para foot/fuzzel"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D examples=false -D test-text-shaping=false -D svg-backend=none"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

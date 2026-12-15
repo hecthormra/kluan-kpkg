@@ -1,0 +1,12 @@
+NAME=iniparser
+VERSION=4.2.6
+SOURCE=iniparser-v4.2.6.tar.gz
+DEPS="cmake"
+DESC="iniparser 4.2.6 - biblioteca C para arquivos .ini (SLFS/GLFS)"
+BUILD_SYSTEM=cmake
+CMAKE_BUILD_DIR=build
+BUILD_FLAGS=-j2
+CONFIGURE_FLAGS="-DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release -GNinja"
+# O cava procura PKG_CHECK_MODULES(libiniparser), mas o projeto instala iniparser.pc.
+POST_INSTALL="set -e; p=$(find /usr/lib /usr/lib64 -name iniparser.pc -print -quit 2>/dev/null); [ -n "$p" ] || { echo 'iniparser.pc nao encontrado'; exit 1; }; ln -sfv "$p" /usr/lib/pkgconfig/libiniparser.pc; ldconfig"
+NOTES="Fonte: https://gitlab.com/iniparser/iniparser/-/archive/v4.2.6/iniparser-v4.2.6.tar.gz (o diretorio interno e iniparser-v4.2.6, com v). Build cmake+ninja conforme SLFS."

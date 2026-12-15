@@ -1,0 +1,4 @@
+# Avisos de dependência — formato: pacote: dep1 dep2 dep3
+# O kluan-pkg NÃO instala as dependências; apenas avisa se estiverem faltando.
+# Exemplo:
+# meuapp: bash glibc

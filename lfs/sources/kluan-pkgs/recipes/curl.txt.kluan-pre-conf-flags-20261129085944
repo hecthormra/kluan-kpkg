@@ -1,0 +1,9 @@
+NAME=curl
+VERSION=8.15.0
+SOURCE=curl-8.15.0.tar.xz
+DEPS="openssl zlib"
+DESC="Cliente HTTP/FTP curl"
+BUILD_SYSTEM=make
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --with-openssl --without-libidn2 --disable-ldap --enable-threaded-resolver"
+MAKEFLAGS=-j2
+POST_INSTALL="ldconfig"

@@ -1,0 +1,9 @@
+NAME=libpciaccess
+VERSION=0.17
+SOURCE=libpciaccess-0.17.tar.xz
+DEPS="zlib"
+DESC="Biblioteca de acesso PCI (necessaria para libdrm Intel)"
+BUILD_SYSTEM=make
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --with-zlib"
+MAKEFLAGS=-j2
+POST_INSTALL="ldconfig"

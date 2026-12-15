@@ -1,0 +1,9 @@
+NAME=gdk-pixbuf
+VERSION=2.42.12
+SOURCE=gdk-pixbuf-2.42.12.tar.xz
+DEPS="glib libpng libjpeg"
+DESC="Carregador de imagens usado pelo GTK3"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D png=enabled -D jpeg=enabled -D gif=enabled -D tiff=disabled -D others=enabled -D introspection=disabled -D man=false -D gtk_doc=false -D docs=false -D tests=false -D installed_tests=false -D gio_sniffing=false"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig && gdk-pixbuf-query-loaders --update-cache || true"

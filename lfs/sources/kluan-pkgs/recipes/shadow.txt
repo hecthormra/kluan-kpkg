@@ -1,0 +1,11 @@
+NAME=shadow
+VERSION=4.18.0
+SOURCE=shadow-4.18.0.tar.xz
+DEPS="libxcrypt"
+DESC="Utilitários de contas e senhas"
+BUILD_SYSTEM=auto
+PRE_CONFIGURE="sed -i 's/groups$(EXEEXT) //' src/Makefile.in"
+CONFIGURE_FLAGS="--sysconfdir=/etc --disable-static --with-{b,yes}crypt --without-libbsd --with-group-name-max-length=32"
+INSTALL_FLAGS=exec_prefix=/usr
+POST_INSTALL="set -e; bk=/etc/kluan-backup-$(date +%Y%m%d%H%M%S); mkdir -pv $bk; for f in passwd group shadow gshadow; do if [ -e /etc/$f ]; then cp -av /etc/$f $bk/; else echo "aviso: /etc/$f ausente"; fi; done; sd=$(mktemp -d /tmp/kluan-shadow-man.XXXXXX); if tar -xf /sources/shadow-4.18.0.tar.xz -C $sd && (cd $sd/shadow-4.18.0 && ./configure --sysconfdir=/etc --disable-static --with-bcrypt --with-yescrypt --without-libbsd --with-group-name-max-length=32 > /dev/null && make -C man install-man); then echo 'man install-man OK'; else for m in $sd/shadow-4.18.0/man/man1/*.1; do install -v -m644 $m /usr/share/man/man1/; done; fi; rm -rf $sd; mkdir -pv /etc/default; useradd -D --gid 999; before=$(grep '^root:' /etc/shadow | cut -d: -f2); pwconv; grpconv; after=$(grep '^root:' /etc/shadow | cut -d: -f2); [ ${before} = ${after} ] || { echo 'ERRO: hash da senha root alterado'; exit 1; }; echo 'hash root preservado'; ldconfig"
+NOTES="POST_INSTALL reproduz LFS 12.4 8.28 (man pages, useradd -D, pwconv/grpconv com backup); senha root NAO e alterada. Guard de chroot do kpkg."

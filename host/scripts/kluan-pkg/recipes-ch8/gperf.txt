@@ -1,0 +1,6 @@
+NAME=gperf
+VERSION=3.3
+SOURCE=gperf-3.3.tar.gz
+DESC="Gerador de funções hash perfeitas"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --docdir=/usr/share/doc/gperf-3.3"

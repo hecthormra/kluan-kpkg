@@ -1,0 +1,6 @@
+NAME=expat
+VERSION=2.7.1
+SOURCE=expat-2.7.1.tar.xz
+DESC="Biblioteca de parser XML"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --docdir=/usr/share/doc/expat-2.7.1"

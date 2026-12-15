@@ -1,0 +1,6 @@
+NAME=make
+VERSION=4.4.1
+SOURCE=make-4.4.1.tar.gz
+DESC="Ferramenta GNU make"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr"

@@ -1,0 +1,7 @@
+NAME=speexdsp
+VERSION=1.2.1
+SOURCE=speexdsp-1.2.1.tar.gz
+DEPS=""
+DESC="SpeexDSP 1.2.1 - biblioteca de processamento de audio usada pelo PulseAudio"
+BUILD_SYSTEM=make
+CONF_FLAGS="--prefix=/usr --disable-static --docdir=/usr/share/doc/speexdsp-1.2.1"

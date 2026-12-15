@@ -1,0 +1,9 @@
+NAME=cairo
+VERSION=1.18.4
+SOURCE=cairo-1.18.4.tar.xz
+DEPS="pixman libpng freetype fontconfig"
+DESC="Biblioteca de graficos 2D Cairo"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D tests=disabled -D gtk_doc=false -D xlib=disabled -D xcb=disabled"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

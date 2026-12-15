@@ -1,0 +1,6 @@
+NAME=procps-ng
+VERSION=4.0.5
+SOURCE=procps-ng-4.0.5.tar.xz
+DESC="Utilitários de processos /proc"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --docdir=/usr/share/doc/procps-ng-4.0.5 --disable-static --disable-kill --enable-watch8bit"

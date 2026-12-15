@@ -1,0 +1,7 @@
+NAME=iana-etc
+VERSION=20250807
+SOURCE=iana-etc-20250807.tar.gz
+DESC="Arquivos /etc/services e /etc/protocols"
+BUILD_SYSTEM=custom
+CUSTOM_BUILD=true
+CUSTOM_INSTALL="install -vDm644 services "$STAGE/etc/services" && install -vDm644 protocols "$STAGE/etc/protocols""

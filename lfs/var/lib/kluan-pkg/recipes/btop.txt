@@ -1,0 +1,8 @@
+NAME=btop
+VERSION=1.4.4
+SOURCE=btop-1.4.4.tar.gz
+DEPS=""
+OPTIONAL_DEPS="lowdown rocm-smi-lib"
+DESC="btop++ 1.4.4 - monitor de recursos TUI (Makefile, GCC puro, sem strip)"
+BUILD_SYSTEM=make
+INSTALL_FLAGS="PREFIX=/usr"

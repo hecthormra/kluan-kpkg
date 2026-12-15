@@ -1,0 +1,8 @@
+NAME=xml-parser
+VERSION=2.47
+SOURCE=XML-Parser-2.47.tar.gz
+DEPS="perl expat"
+DESC="Módulo XML::Parser para Perl"
+BUILD_SYSTEM=custom
+CUSTOM_BUILD="perl Makefile.PL PREFIX=/usr && make"
+CUSTOM_INSTALL="make DESTDIR="$STAGE" install"

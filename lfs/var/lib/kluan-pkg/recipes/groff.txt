@@ -1,0 +1,7 @@
+NAME=groff
+VERSION=1.23.0
+SOURCE=groff-1.23.0.tar.gz
+DESC="Sistema de formatação de documentos"
+BUILD_SYSTEM=auto
+CONFIGURE_ENV=PAGE=A4
+CONFIGURE_FLAGS="--prefix=/usr"

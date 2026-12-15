@@ -1,0 +1,8 @@
+NAME=user0-bash-config
+VERSION=1.0
+SOURCE=user0-bash-config-1.0.tar.xz
+DEPS=""
+DESC="Prompt bash colorido e shell de login do usuario user0"
+BUILD_SYSTEM=custom
+CUSTOM_INSTALL="install -d -m 0755 $DESTDIR/home/user0 && cp -a home/user0/. $DESTDIR/home/user0/"
+POST_INSTALL="chown user0:user0 /home/user0/.bashrc /home/user0/.bash_profile && chmod 0644 /home/user0/.bashrc /home/user0/.bash_profile"

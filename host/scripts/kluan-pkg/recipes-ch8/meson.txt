@@ -1,0 +1,7 @@
+NAME=meson
+VERSION=1.8.3
+SOURCE=meson-1.8.3.tar.gz
+DEPS="python ninja flit-core packaging"
+DESC="Sistema de build Meson"
+BUILD_SYSTEM=python
+PY_PACKAGE=meson

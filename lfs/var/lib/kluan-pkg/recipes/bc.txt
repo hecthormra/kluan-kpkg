@@ -1,0 +1,7 @@
+NAME=bc
+VERSION=7.0.3
+SOURCE=bc-7.0.3.tar.xz
+DESC="Calculadora arbitrária"
+BUILD_SYSTEM=auto
+CONFIGURE_ENV="CC='gcc -std=c99'"
+CONFIGURE_FLAGS="--prefix=/usr -G -O3 -r"

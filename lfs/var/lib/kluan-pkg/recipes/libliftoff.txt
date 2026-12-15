@@ -1,0 +1,9 @@
+NAME=libliftoff
+VERSION=0.5.0
+SOURCE=libliftoff-0.5.0.tar.xz
+DEPS="libdrm"
+DESC="Biblioteca de planejamento de camadas KMS"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

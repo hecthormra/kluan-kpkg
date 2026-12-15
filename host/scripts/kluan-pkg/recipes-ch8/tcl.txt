@@ -1,0 +1,8 @@
+NAME=tcl
+VERSION=8.6.16
+SOURCE=tcl8.6.16-src.tar.gz
+DESC="Linguagem Tcl"
+BUILD_SYSTEM=auto
+BUILD_DIR=unix
+CONFIGURE_FLAGS="--prefix=/usr --mandir=/usr/share/man --disable-rpath"
+NOTES="Páginas HTML e install-private-headers podem ser feitas manualmente."

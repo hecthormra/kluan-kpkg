@@ -1,0 +1,15 @@
+NAME=elogind
+VERSION=255.17
+SOURCE=elogind-255.17.tar.gz
+DEPS="libcap dbus pam"
+OPTIONAL_DEPS="acl? audit? polkit?"
+DESC="elogind 255.17 - logind standalone para SysV (meson, GCC, sem systemd; com PAM)"
+BUILD_SYSTEM=meson
+MESON_BUILD_DIR=build
+BUILD_FLAGS=-j2
+# man/html desligados (sem docbook/libxslt). PAM LIGADO: e o pam_elogind.so
+# que registra a sessao no logind (CreateSession) durante o login no tty1.
+# Requer Linux-PAM instalado ANTES desta recompilacao (libpam + libpam_misc).
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release --wrap-mode=nofallback -D man=disabled -D html=disabled -D docdir=/usr/share/doc/elogind-255.17 -D cgroup-controller=elogind -D dev-kvm-mode=0660 -D dbuspolicydir=/etc/dbus-1/system.d -D pam=enabled -D default-kill-user-processes=false -D tests=false"
+# Symlinks de compatibilidade systemd (BLFS) + machine-id para o elogind.
+POST_INSTALL="set -e; ln -sfv libelogind.pc /usr/lib/pkgconfig/libsystemd.pc; ln -sfvn elogind /usr/include/systemd; [ -f /etc/machine-id ] || { [ -f /var/lib/dbus/machine-id ] && install -D -m644 /var/lib/dbus/machine-id /etc/machine-id; }; ldconfig"

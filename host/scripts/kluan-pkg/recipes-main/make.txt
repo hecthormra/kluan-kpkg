@@ -1,0 +1,7 @@
+NAME=make
+VERSION=4.4.1
+SOURCE=make-4.4.1.tar.gz
+DEPS=glibc
+DESC=Ferramenta make (GNU)
+CONFIGURE_FLAGS="--prefix=/usr"
+BUILD_SYSTEM=auto

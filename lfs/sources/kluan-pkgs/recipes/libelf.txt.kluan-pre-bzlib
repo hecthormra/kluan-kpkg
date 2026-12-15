@@ -1,0 +1,8 @@
+NAME=libelf
+VERSION=0.193
+SOURCE=elfutils-0.193.tar.bz2
+DEPS="zlib"
+DESC="Biblioteca de acesso a arquivos ELF"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --disable-debuginfod --enable-libdebuginfod=dummy"
+INSTALL_TARGET="-C libelf install"

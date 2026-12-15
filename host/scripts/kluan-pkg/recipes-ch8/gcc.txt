@@ -1,0 +1,11 @@
+NAME=gcc
+VERSION=15.2.0
+SOURCE=gcc-15.2.0.tar.xz
+DEPS="gmp mpfr mpc"
+DESC="Compilador GNU C/C++"
+BUILD_SYSTEM=auto
+BUILD_OUT_DIR=build
+PRE_CONFIGURE="sed -e '/m64=/s/lib64/lib/' -i.orig gcc/config/i386/t-linux64"
+POST_CONFIGURE="sed -e '/cpython/d' -i ../gcc/testsuite/gcc.dg/plugin/plugin.exp"
+CONFIGURE_FLAGS="--prefix=/usr LD=ld --enable-languages=c,c++ --enable-default-pie --enable-default-ssp --enable-host-pie --disable-multilib --disable-bootstrap --disable-fixincludes --with-system-zlib"
+NOTES="Requer gmp/mpfr/mpc já instalados; não gerencia toolchain de Capítulo 5."

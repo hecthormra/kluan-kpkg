@@ -1,0 +1,17 @@
+NAME=pipewire
+VERSION=1.4.7
+SOURCE=pipewire-1.4.7.tar.bz2
+DEPS="dbus alsa-lib libcap libsndfile"
+OPTIONAL_DEPS="elogind? libpulse? bluez? gstreamer? ffmpeg? libcamera? vulkan?"
+DESC="PipeWire 1.4.7 - servidor de audio/video (meson, Wayland puro, sem X11, GCC)"
+BUILD_SYSTEM=meson
+MESON_BUILD_DIR=build
+BUILD_FLAGS=-j2
+# session-managers=[] impede o meson de baixar o wireplumber como subprojeto.
+# systemd/X11/bluez5 desligados; JACK e v4l2 (shims) fora; ALSA e sndfile dentro.
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release --wrap-mode=nofallback -D session-managers=[] -D systemd=disabled -D x11=disabled -D bluez5=disabled -D libcamera=disabled -D gstreamer=disabled -D jack=disabled -D tests=disabled -D examples=disabled -D docs=disabled -D man=disabled -D alsa=enabled -D pipewire-alsa=enabled -D sndfile=enabled -D pipewire-jack=disabled -D pipewire-v4l2=disabled"
+# pipewire-pulse NAO e um pacote separado: este build instala o symlink
+# /usr/bin/pipewire-pulse -> pipewire (multicall) e o
+# /usr/share/pipewire/pipewire-pulse.conf. O POST_INSTALL so garante o
+# symlink (caso o meson nao o tenha criado) e atualiza o cache de libs.
+POST_INSTALL="set -e; [ -e /usr/bin/pipewire-pulse ] || ln -sfv pipewire /usr/bin/pipewire-pulse; [ -f /usr/share/pipewire/pipewire-pulse.conf ] || echo 'AVISO: pipewire-pulse.conf ausente'; ldconfig"

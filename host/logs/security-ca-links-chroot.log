@@ -1,0 +1,18 @@
+'/etc/ssl/certs/ca-bundle.crt' -> '/etc/pki/tls/certs/ca-bundle.crt'
+'/etc/ssl/certs/ca-certificates.crt' -> '/etc/pki/tls/certs/ca-bundle.crt'
+'/etc/ssl/cert.pem' -> '/etc/pki/tls/certs/ca-bundle.crt'
+=== links
+lrwxrwxrwx 1 root root 32 Nov 29 14:33 /etc/ssl/cert.pem -> /etc/pki/tls/certs/ca-bundle.crt
+lrwxrwxrwx 1 root root 32 Nov 29 14:33 /etc/ssl/certs/ca-bundle.crt -> /etc/pki/tls/certs/ca-bundle.crt
+lrwxrwxrwx 1 root root 32 Nov 29 14:33 /etc/ssl/certs/ca-certificates.crt -> /etc/pki/tls/certs/ca-bundle.crt
+=== curl default
+curl: (60) SSL certificate problem: unable to get local issuer certificate
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the webpage mentioned above.
+curl_status=000
+CURL_FALHOU
+=== wget default
+WGET_OK

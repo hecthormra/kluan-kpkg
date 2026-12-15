@@ -1,0 +1,7 @@
+NAME=autoconf
+VERSION=2.72
+SOURCE=autoconf-2.72.tar.xz
+DEPS="perl m4"
+DESC="Gerador de scripts configure"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr"

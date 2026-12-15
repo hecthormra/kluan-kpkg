@@ -1,0 +1,7 @@
+NAME=alsa-lib
+VERSION=1.2.14
+SOURCE=alsa-lib-1.2.14.tar.bz2
+DEPS=""
+DESC="ALSA Library 1.2.14 - biblioteca de acesso ao som ALSA"
+BUILD_SYSTEM=make
+CONFIGURE_FLAGS="--prefix=/usr --disable-static"

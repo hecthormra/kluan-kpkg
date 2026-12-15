@@ -1,0 +1,9 @@
+NAME=openssl
+VERSION=3.5.2
+SOURCE=openssl-3.5.2.tar.gz
+DESC="Biblioteca SSL/TLS"
+BUILD_SYSTEM=auto
+CONFIGURE_CMD=./config
+POST_CONFIGURE="sed -i '/INSTALL_LIBS/s/libcrypto.a libssl.a//' Makefile"
+CONFIGURE_FLAGS="--prefix=/usr --openssldir=/etc/ssl --libdir=lib shared zlib-dynamic"
+INSTALL_FLAGS=MANSUFFIX=ssl

@@ -1,0 +1,14 @@
+NAME=cmatrix
+VERSION=2.0
+SOURCE=cmatrix-v2.0-Butterscotch.tar
+DEPS="ncurses"
+DESC="cmatrix 2.0 - efeito Matrix (chuva de caracteres) no terminal"
+# Forcado 'make': o release traz CMakeLists.txt, mas o configure ja gerado e
+# o caminho recomendado pelo upstream.
+BUILD_SYSTEM=make
+BUILD_FLAGS=-j2
+# O tarball de release vem com 'cmatrix' e 'cmatrix.o' ja compilados dentro;
+# remove para forcar recompilacao local com o GCC do sistema.
+PRE_CONFIGURE="rm -f cmatrix cmatrix.o"
+CONFIGURE_FLAGS="--prefix=/usr"
+NOTES="Fonte: https://github.com/abishekvashok/cmatrix/releases/download/v2.0/cmatrix-v2.0-Butterscotch.tar (release 'Butterscotch', 2019). Depende so de ncurses (libncurses). Uso: cmatrix -ba -u 2 -C green ; -s = screensaver (sai com qualquer tecla)."

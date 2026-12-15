@@ -1,0 +1,2 @@
+home/user0/.bash_profile
+home/user0/.bashrc

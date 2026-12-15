@@ -1,0 +1,9 @@
+NAME=jetbrains-mono-nerd
+VERSION=3.5.1
+SOURCE=JetBrainsMono-3.5.1-packed.tar.xz
+DEPS=""
+DESC="JetBrains Mono Nerd Font 3.5.1 para foot/fuzzel/mangowm"
+BUILD_SYSTEM=custom
+CUSTOM_BUILD=":"
+CUSTOM_INSTALL="install -d -m 0755 $STAGE/usr/share/fonts/JetBrainsMonoNerdFont && cp -v *.ttf $STAGE/usr/share/fonts/JetBrainsMonoNerdFont/"
+POST_INSTALL="fc-cache -f"

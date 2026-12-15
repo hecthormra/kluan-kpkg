@@ -1,0 +1,7 @@
+NAME=packaging
+VERSION=25.0
+SOURCE=packaging-25.0.tar.gz
+DEPS="python flit-core"
+DESC="Biblioteca Python de versionamento/pacotes"
+BUILD_SYSTEM=python
+PY_PACKAGE=packaging

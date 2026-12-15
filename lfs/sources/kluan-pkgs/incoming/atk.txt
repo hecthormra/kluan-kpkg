@@ -1,0 +1,9 @@
+NAME=atk
+VERSION=2.38.0
+SOURCE=atk-2.38.0.tar.xz
+DEPS="glib"
+DESC="ATK - dependencia de acessibilidade do GTK3"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D introspection=false -D docs=false"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"

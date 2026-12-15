@@ -1,0 +1,6 @@
+NAME=gettext
+VERSION=0.26
+SOURCE=gettext-0.26.tar.xz
+DESC="Internacionalização e localização"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --docdir=/usr/share/doc/gettext-0.26"

@@ -1,0 +1,10 @@
+NAME=shadow
+VERSION=4.18.0
+SOURCE=shadow-4.18.0.tar.xz
+DEPS="libxcrypt"
+DESC="Utilitários de contas e senhas"
+BUILD_SYSTEM=auto
+PRE_CONFIGURE="sed -i 's/groups$(EXEEXT) //' src/Makefile.in"
+CONFIGURE_FLAGS="--sysconfdir=/etc --disable-static --with-{b,yes}crypt --without-libbsd --with-group-name-max-length=32"
+INSTALL_FLAGS=exec_prefix=/usr
+NOTES="Instalar man pages com 'make -C man install-man' manualmente."

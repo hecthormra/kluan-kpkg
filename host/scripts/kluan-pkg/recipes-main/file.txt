@@ -1,0 +1,7 @@
+NAME=file
+VERSION=5.46
+SOURCE=file-5.46.tar.gz
+DEPS=glibc zlib
+DESC=Identificação de tipos de arquivo
+CONFIGURE_FLAGS="--prefix=/usr"
+BUILD_SYSTEM=auto

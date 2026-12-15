@@ -1,0 +1,10 @@
+NAME=udev
+VERSION=257.8
+SOURCE=systemd-257.8.tar.gz
+DEPS="meson ninja libcap"
+DESC="Gerenciador de dispositivos udev"
+BUILD_SYSTEM=custom
+BUILD_OUT_DIR=build
+CUSTOM_BUILD="mkdir -p build; cd build; meson setup --prefix=/usr --buildtype=release -Dmode=release -Ddev-kvm-mode=0660 -Dlink-udev-shared=false -Dlogind=false -Dvconsole=false .. && udev_helpers=$(grep "'name' :" ../src/udev/meson.build | awk '{print $3}' | tr -d ",'" | grep -v udevadm) && ninja -j2 udevadm systemd-hwdb $(ninja -n | grep -Eo '(src/(lib)?udev|rules.d|hwdb.d)/[^ ]*') $(realpath libudev.so --relative-to .) $udev_helpers"
+CUSTOM_INSTALL="cd build; udev_helpers=$(grep "'name' :" ../src/udev/meson.build | awk '{print $3}' | tr -d ",'" | grep -v udevadm); install -vm755 -d "$STAGE/usr/lib/udev"/{hwdb.d,rules.d,network} "$STAGE/etc/udev"/{hwdb.d,rules.d,network} "$STAGE/usr/lib/pkgconfig" "$STAGE/usr/share/pkgconfig" "$STAGE/usr/bin" "$STAGE/usr/sbin"; install -vm755 udevadm "$STAGE/usr/bin/"; install -vm755 systemd-hwdb "$STAGE/usr/bin/udev-hwdb"; ln -svfn ../bin/udevadm "$STAGE/usr/sbin/udevd"; cp -av libudev.so{,*[0-9]} "$STAGE/usr/lib/"; install -vm644 ../src/libudev/libudev.h "$STAGE/usr/include/"; install -vm644 src/libudev/*.pc "$STAGE/usr/lib/pkgconfig/"; install -vm644 src/udev/*.pc "$STAGE/usr/share/pkgconfig/"; install -vm644 ../src/udev/udev.conf "$STAGE/etc/udev/"; install -vm644 rules.d/* ../rules.d/README "$STAGE/usr/lib/udev/rules.d/"; install -vm644 $(find ../rules.d/*.rules -not -name '*power-switch*') "$STAGE/usr/lib/udev/rules.d/"; install -vm644 hwdb.d/* ../hwdb.d/{*.hwdb,README} "$STAGE/usr/lib/udev/hwdb.d/"; install -vm755 $udev_helpers "$STAGE/usr/lib/udev"; install -vm644 ../network/99-default.link "$STAGE/usr/lib/udev/network"; tar -xf /sources/udev-lfs-20230818.tar.xz -C .; make -f udev-lfs-20230818/Makefile.lfs DESTDIR="$STAGE" install"
+NOTES="Páginas man de /sources/systemd-man-pages-257.8.tar.xz e udevadm hwdb update são manuais."

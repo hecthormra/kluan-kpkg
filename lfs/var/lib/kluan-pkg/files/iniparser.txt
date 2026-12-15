@@ -1,0 +1,13 @@
+usr/include/iniparser/dictionary.h
+usr/include/iniparser/iniparser.h
+usr/lib64/cmake/iniparser/iniparser-config-version.cmake
+usr/lib64/cmake/iniparser/iniparser-config.cmake
+usr/lib64/cmake/iniparser/iniparser-sharedTargets-release.cmake
+usr/lib64/cmake/iniparser/iniparser-sharedTargets.cmake
+usr/lib64/cmake/iniparser/iniparser-staticTargets-release.cmake
+usr/lib64/cmake/iniparser/iniparser-staticTargets.cmake
+usr/lib64/libiniparser.a
+usr/lib64/libiniparser.so
+usr/lib64/libiniparser.so.4
+usr/lib64/libiniparser.so.4.2.6
+usr/lib64/pkgconfig/iniparser.pc

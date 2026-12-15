@@ -1,0 +1,8 @@
+NAME=hwdata
+VERSION=0.398
+SOURCE=hwdata-0.398.tar.gz
+DEPS=""
+DESC="Banco de dados de hardware PCI/USB"
+BUILD_SYSTEM=make
+CONFIGURE_FLAGS="--prefix=/usr"
+MAKEFLAGS=-j2

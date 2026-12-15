@@ -1,0 +1,5 @@
+# Dependencias do cmake - formato compativel com DEPS_FILE do kpkg (pacote: dep1 dep2)
+# Nota: o kpkg so le /etc/kluan-pkg-deps.txt por padrao; este arquivo e complementar.
+# As DEPS da propria receita cmake.txt ja avisam normalmente sem mexer na config.
+cmake: gcc make zlib expat bzip2 xz curl
+cmake: ninja? python?

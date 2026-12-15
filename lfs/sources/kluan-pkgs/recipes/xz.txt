@@ -1,0 +1,6 @@
+NAME=xz
+VERSION=5.8.1
+SOURCE=xz-5.8.1.tar.xz
+DESC="Compressor XZ"
+BUILD_SYSTEM=make
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --docdir=/usr/share/doc/xz-5.8.1"

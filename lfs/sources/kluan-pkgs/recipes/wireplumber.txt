@@ -1,0 +1,13 @@
+NAME=wireplumber
+VERSION=0.5.10
+SOURCE=wireplumber-0.5.10.tar.bz2
+DEPS="pipewire glib lua elogind"
+OPTIONAL_DEPS="pam? polkit?"
+DESC="WirePlumber 0.5.10 - gerenciador de sessao/politica do PipeWire (meson, Lua do sistema, elogind)"
+BUILD_SYSTEM=meson
+MESON_BUILD_DIR=build
+BUILD_FLAGS=-j2
+# system-lua=true usa /usr/lib/pkgconfig/lua-5.4.pc da receita lua (sem baixar
+# o subprojeto Lua). elogind=enabled usa libelogind.pc; systemd desligado.
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release --wrap-mode=nofallback -D system-lua=true -D elogind=enabled -D systemd=disabled -D systemd-user-service=false -D systemd-system-service=false -D tests=false -D doc=disabled -D introspection=disabled"
+POST_INSTALL="ldconfig"

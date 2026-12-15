@@ -1,0 +1,7 @@
+NAME=patch
+VERSION=2.8
+SOURCE=patch-2.8.tar.xz
+DEPS=glibc
+DESC=Aplicação de patches
+CONFIGURE_FLAGS="--prefix=/usr"
+BUILD_SYSTEM=auto

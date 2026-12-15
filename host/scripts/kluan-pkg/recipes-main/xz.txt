@@ -1,0 +1,7 @@
+NAME=xz
+VERSION=5.8.1
+SOURCE=xz-5.8.1.tar.xz
+DEPS=glibc
+DESC=Compressor/descompressor XZ
+CONFIGURE_FLAGS="--prefix=/usr --disable-static --docdir=/usr/share/doc/xz-5.8.1"
+BUILD_SYSTEM=auto

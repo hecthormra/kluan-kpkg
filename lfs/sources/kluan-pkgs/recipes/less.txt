@@ -1,0 +1,6 @@
+NAME=less
+VERSION=679
+SOURCE=less-679.tar.gz
+DESC="Paginador de texto"
+BUILD_SYSTEM=auto
+CONFIGURE_FLAGS="--prefix=/usr --sysconfdir=/etc"

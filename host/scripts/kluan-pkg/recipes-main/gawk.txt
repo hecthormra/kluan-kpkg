@@ -1,0 +1,7 @@
+NAME=gawk
+VERSION=5.3.2
+SOURCE=gawk-5.3.2.tar.xz
+DEPS=glibc
+DESC=Processador AWK (GNU)
+CONFIGURE_FLAGS="--prefix=/usr"
+BUILD_SYSTEM=auto

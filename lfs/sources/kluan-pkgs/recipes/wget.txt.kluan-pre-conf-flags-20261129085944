@@ -1,0 +1,8 @@
+NAME=wget
+VERSION=1.25.0
+SOURCE=wget-1.25.0.tar.gz
+DEPS="openssl"
+DESC="Cliente de download wget"
+BUILD_SYSTEM=make
+CONFIGURE_FLAGS="--prefix=/usr --sysconfdir=/etc --with-ssl=openssl --disable-debug --disable-static"
+MAKEFLAGS=-j2

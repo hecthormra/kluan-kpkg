@@ -1,0 +1,8 @@
+NAME=fuzzel
+VERSION=1.9.2
+SOURCE=fuzzel-1.9.2.tar.xz
+DEPS="wayland wayland-protocols libxkbcommon fcft tllist cairo pango pixman"
+DESC="Lancador de aplicativos Wayland fuzzel"
+BUILD_SYSTEM=meson
+CONFIGURE_FLAGS="--prefix=/usr --buildtype=release -D enable-cairo=enabled -D png-backend=libpng -D svg-backend=nanosvg"
+BUILD_FLAGS=-j2

@@ -1,0 +1,10 @@
+NAME=coreutils
+VERSION=9.7
+SOURCE=coreutils-9.7.tar.xz
+DEPS="attr acl"
+DESC="Utilitários GNU básicos"
+BUILD_SYSTEM=auto
+PATCHES="coreutils-9.7-upstream_fix-1.patch coreutils-9.7-i18n-1.patch"
+PRE_CONFIGURE="autoreconf -fv && automake -af"
+CONFIGURE_ENV=FORCE_UNSAFE_CONFIGURE=1
+CONFIGURE_FLAGS="--prefix=/usr --enable-no-install-program=kill,uptime"

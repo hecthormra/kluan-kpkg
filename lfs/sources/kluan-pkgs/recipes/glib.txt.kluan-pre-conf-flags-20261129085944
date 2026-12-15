@@ -1,0 +1,9 @@
+NAME=glib
+VERSION=2.84.4
+SOURCE=glib-2.84.4.tar.xz
+DEPS="pcre2 libffi zlib"
+DESC="Biblioteca de utilitarios GLib/GIO"
+BUILD_SYSTEM=meson
+CONF_FLAGS="--prefix=/usr --buildtype=release -D gtk_doc=false -D introspection=disabled -D man=false -D man-pages=false -D tests=false -D libmount=false -D nls=enabled"
+BUILD_FLAGS=-j2
+POST_INSTALL="ldconfig"
